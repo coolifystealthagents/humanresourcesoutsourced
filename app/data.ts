@@ -27,17 +27,6 @@ import { octoberTwentySeventhBlogPosts } from './oct27-blog';
 import { octoberTwentySixthBlogPosts } from './oct26-blog';
 import { octoberTwentyFifthBlogPosts } from './oct25-blog';
 import { octoberTwentyTwoBlogPosts } from './oct22-content';
-import { october5HelpDeskPost } from './blog/october5-help-desk-service-levels';
-import { october5FileMigrationPost } from './blog/october5-employee-file-migration';
-import { october5KickoffPost } from './blog/october5-hr-outsourcing-kickoff-packet';
-import { october5ProposalPost } from './blog/october5-compare-hr-outsourcing-proposals';
-import { october5PilotPost } from './blog/october5-hr-admin-pilot';
-import { october5CapacityPost } from './blog/october5-seasonal-hr-capacity';
-import { october5RenewalPost } from './blog/october5-hr-outsourcing-renewal';
-import { october5ResponsibilityPost } from './blog/october5-hr-responsibility-matrix';
-import { october5KnowledgePost } from './blog/october5-hr-knowledge-base';
-import { october5CommunicationsPost } from './blog/october5-employee-communications';
-import { october5ReadinessPost } from './blog/october5-hr-readiness';
 import { october2BlogPosts } from './blog/october2-batch';
 import { september28BlogPosts } from './blog/september28-batch';
 import { september25BlogPosts } from './blog/september25-batch';
@@ -182,75 +171,7 @@ const evergreenBlogPosts = [
 ] as const;
 
 // The dated daily batch is the newest family content and must precede evergreen posts.
-export const blogPosts = [
-  ...nov06BlogPosts,
-  ...nov08BlogPosts,
-  ...nov09BlogPosts,
-  ...nov10BlogPosts,
-  ...nov19BlogPosts,
-  ...nov21BlogPosts,
-  ...nov20BlogPosts,
-  ...nov22BlogPosts,
-  ...nov23BlogPosts,
-  ...nov24BlogPosts,
-  ...nov18BlogPosts,
-  ...nov17BlogPosts,
-  ...nov16BlogPosts,
-  ...nov11BlogPosts,
-  ...nov07BlogPosts,
-  ...nov05BlogPosts,
-  ...nov04BlogPosts,
-  ...nov03BlogPosts,
-  ...nov02BlogPosts,
-  ...nov01BlogPosts,
-  ...octoberTwentyEighthBlogPosts,
-  ...octoberTwentySeventhBlogPosts,
-  ...octoberTwentySixthBlogPosts,
-  ...octoberTwentyFifthBlogPosts,
-  ...octoberTwentyTwoBlogPosts,
-  ...october13BlogPosts,
-  ...october12BlogPosts,
-  ...october8BlogPosts,
-  october5ReadinessPost,
-  october5CommunicationsPost,
-  october5KnowledgePost,
-  october5ResponsibilityPost,
-  october5RenewalPost,
-  october5CapacityPost,
-  october5PilotPost,
-  october5ProposalPost,
-  october5KickoffPost,
-  october5FileMigrationPost,
-  october5HelpDeskPost,
-  ...october5BlogPosts,
-  ...october2BlogPosts,
-  ...september28BlogPosts,
-  ...september25BlogPosts,
-  ...september24BlogPosts,
-  ...september23BlogPosts,
-  ...september22BlogPosts,
-  ...september18BlogPosts,
-  ...september14BlogPosts,
-  ...september10BlogPosts,
-  ...september8BlogPosts,
-  ...september7BlogPosts,
-  ...september4BlogPosts,
-  ...september3BlogPosts,
-  ...september2BlogPosts,
-  ...september1BlogPosts,
-  ...august31BlogPosts,
-  ...august23BlogPosts,
-  ...august21BlogPosts,
-  ...august20BlogPosts,
-  ...august19BlogPosts,
-  ...august18BlogPosts,
-  ...august18Repair4Posts,
-  ...august17BlogPosts,
-  ...august14BlogPosts,
-  ...august13BlogPosts,
-  ...august11BlogPosts,
-  ...dailyBlogPosts,
-  ...evergreenBlogPosts] as const;
+export const blogPosts: readonly { slug: string; title: string; excerpt: string; published?: string; updated?: string }[] = [];
 
 export const staffingOffer = {
   included: [
