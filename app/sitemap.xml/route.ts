@@ -1,3 +1,4 @@
+import { publishedSlugs } from "../services/published-service-data";
 import * as data from '../data';
 import { fleetServices, allResearchPosts, postsPerPage } from '../fleet-data';
 
@@ -19,6 +20,7 @@ export function GET() {
     '/privacy',
     '/terms',
     '/cancellation-policy',
+    ...publishedSlugs.map((slug) => `/services/${slug}`),
     ...Array.from(serviceSlugs, (slug) => `/services/${slug}`),
     ...Array.from({ length: Math.max(0, pageCount - 1) }, (_, index) => `/blog/page/${index + 2}`),
   ];

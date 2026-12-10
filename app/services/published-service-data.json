@@ -1,0 +1,1154 @@
+{
+  "operations-support": {
+    "title": "HR Operations Support Services",
+    "group": "records",
+    "existing": true,
+    "example": "An employee update is submitted to two inboxes with different effective dates. The desk records both sources and asks HR to confirm the authorized action.",
+    "intro": "This workflow starts with the authoritative system or original document, access rules and review owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Scope of HR operations tasks",
+        "description": "Confirm the authoritative system or original document, access rules and review owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Process documentation & handoffs",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Turnaround and reporting cadence",
+        "description": "Prepare the completed handoff and any unresolved items together. A queue of open HR actions with source, access controls and reviewer assignments."
+      }
+    ],
+    "deliverable": "A queue of open HR actions with source, access controls and reviewer assignments.",
+    "photo": "/service-catalog/operations-support.jpg",
+    "alt": "Sorting completed and outstanding work",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "start": "Bring the authoritative system or original document, access rules and review owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for hR Operations Support Services?",
+        "answer": "A queue of open HR actions with source, access controls and reviewer assignments."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the authoritative system or original document, access rules and review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "employee-records-administration": {
+    "title": "Employee & Candidate Records Administration",
+    "group": "records",
+    "existing": true,
+    "example": "A candidate advances into onboarding but the old recruiting folder includes unnecessary data. HR identifies what belongs in the employee file before transfer.",
+    "intro": "This workflow starts with the authoritative system or original document, access rules and review owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Centralized record repository",
+        "description": "Confirm the authoritative system or original document, access rules and review owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Document categories handled",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Consistent access and retention rules",
+        "description": "Prepare the completed handoff and any unresolved items together. A personnel records index with permission, retention and missing-record notes."
+      }
+    ],
+    "deliverable": "A personnel records index with permission, retention and missing-record notes.",
+    "photo": "/service-catalog/employee-records-administration.jpg",
+    "alt": "The person responsible taking a call",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "start": "Bring the authoritative system or original document, access rules and review owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for employee & Candidate Records Administration?",
+        "answer": "A personnel records index with permission, retention and missing-record notes."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the authoritative system or original document, access rules and review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "candidate-screening": {
+    "title": "Candidate Screening Administration",
+    "group": "hiring",
+    "existing": false,
+    "example": "A résumé lists two positions under the same dates. The assistant records the discrepancy for recruiter review and leaves eligibility decisions with the hiring team.",
+    "intro": "This workflow starts with the approved position brief, documented criteria and requisition owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Screening criteria setup",
+        "description": "Confirm the approved position brief, documented criteria and requisition owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Qualification validation workflow",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Shortlist delivery format",
+        "description": "Prepare the completed handoff and any unresolved items together. A recorded screening checklist and recruiter escalation queue."
+      }
+    ],
+    "deliverable": "A recorded screening checklist and recruiter escalation queue.",
+    "photo": "/service-catalog/candidate-screening.jpg",
+    "alt": "Preparing the next day’s materials",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "start": "Bring the approved position brief, documented criteria and requisition owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for candidate Screening Administration?",
+        "answer": "A recorded screening checklist and recruiter escalation queue."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved position brief, documented criteria and requisition owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "employee-onboarding-documentation-audit": {
+    "title": "New Employee Onboarding Documentation Review",
+    "group": "onboarding",
+    "existing": false,
+    "example": "A new starter has uploaded a signed offer but the policy acknowledgment is stale. The assistant marks the missing current version and sends the approved request.",
+    "intro": "This workflow starts with the approved starter checklist, privacy requirements and current status. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Onboarding process review",
+        "description": "Confirm the approved starter checklist, privacy requirements and current status before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Training documentation check",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "New-hire documentation completeness findings",
+        "description": "Prepare the completed handoff and any unresolved items together. An onboarding packet tracker with required items and approved exceptions."
+      }
+    ],
+    "deliverable": "An onboarding packet tracker with required items and approved exceptions.",
+    "photo": "/service-catalog/employee-onboarding-documentation-audit.jpg",
+    "alt": "An anonymous workstation between appointments",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "start": "Bring the approved starter checklist, privacy requirements and current status. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for new Employee Onboarding Documentation Review?",
+        "answer": "An onboarding packet tracker with required items and approved exceptions."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved starter checklist, privacy requirements and current status. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "hris-document-preparation": {
+    "title": "HRIS Document Organization & Upload Preparation",
+    "group": "records",
+    "existing": false,
+    "example": "A file carries a full identity number in its filename. The desk follows the restricted handling procedure and asks HR to approve the corrected record.",
+    "intro": "This workflow starts with the authoritative system or original document, access rules and review owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Document intake & naming standards",
+        "description": "Confirm the authoritative system or original document, access rules and review owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "File organization & indexing workflow",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Pre-upload quality checks",
+        "description": "Prepare the completed handoff and any unresolved items together. An HRIS upload queue with naming, access and completeness checks."
+      }
+    ],
+    "deliverable": "An HRIS upload queue with naming, access and completeness checks.",
+    "photo": "/service-catalog/hris-document-preparation.jpg",
+    "alt": "Checking a discrepancy against a second source",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "start": "Bring the authoritative system or original document, access rules and review owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for hRIS Document Organization & Upload Preparation?",
+        "answer": "An HRIS upload queue with naming, access and completeness checks."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the authoritative system or original document, access rules and review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "learning-administration": {
+    "title": "LMS Administrator Virtual Assistant Hire",
+    "group": "learning",
+    "existing": true,
+    "example": "A transferred employee appears in two training cohorts. The desk checks assignment rules with the learning owner before removing an enrollment.",
+    "intro": "This workflow starts with the approved training record, assigned cohort and LMS owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "User accounts, roles and enrolments management",
+        "description": "Confirm the approved training record, assigned cohort and LMS owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Course and learning path administration",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Permissions and access configuration",
+        "description": "Prepare the completed handoff and any unresolved items together. An LMS enrollment and completion register with learner support notes."
+      }
+    ],
+    "deliverable": "An LMS enrollment and completion register with learner support notes.",
+    "photo": "/service-catalog/learning-administration.jpg",
+    "alt": "Finishing the last open item before leaving",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "start": "Bring the approved training record, assigned cohort and LMS owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for lMS Administrator Virtual Assistant Hire?",
+        "answer": "An LMS enrollment and completion register with learner support notes."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved training record, assigned cohort and LMS owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "offer-and-onboarding-support": {
+    "title": "Offer Administration and Onboarding Support",
+    "group": "hiring",
+    "existing": false,
+    "example": "A finalist asks for a revised start date. The assistant prepares the update while the authorized recruiter handles terms and written approval.",
+    "intro": "This workflow starts with the approved position brief, documented criteria and requisition owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Offer preparation and negotiation support",
+        "description": "Confirm the approved position brief, documented criteria and requisition owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Pre-boarding and onboarding coordination",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Handoff to HR and hiring managers",
+        "description": "Prepare the completed handoff and any unresolved items together. An offer status and onboarding dependency tracker for recruiter review."
+      }
+    ],
+    "deliverable": "An offer status and onboarding dependency tracker for recruiter review.",
+    "photo": "/service-catalog/offer-and-onboarding-support.jpg",
+    "alt": "A practical bottleneck being resolved",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "start": "Bring the approved position brief, documented criteria and requisition owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for offer Administration and Onboarding Support?",
+        "answer": "An offer status and onboarding dependency tracker for recruiter review."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved position brief, documented criteria and requisition owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "hr-operations-audit": {
+    "title": "HR Operations and Process Audit",
+    "group": "records",
+    "existing": false,
+    "example": "Leave requests are approved in the HRIS and also tracked manually. The desk compares timestamps and flags the source-of-truth issue for HR.",
+    "intro": "This workflow starts with the authoritative system or original document, access rules and review owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Talent management, employee relations and compensation structure review",
+        "description": "Confirm the authoritative system or original document, access rules and review owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Inefficiency identification",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Improvement recommendations",
+        "description": "Prepare the completed handoff and any unresolved items together. A process review map, sampled exceptions and action owners."
+      }
+    ],
+    "deliverable": "A process review map, sampled exceptions and action owners.",
+    "photo": "/service-catalog/hr-operations-audit.jpg",
+    "alt": "A colleague explaining one small detail",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "start": "Bring the authoritative system or original document, access rules and review owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for hR Operations and Process Audit?",
+        "answer": "A process review map, sampled exceptions and action owners."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the authoritative system or original document, access rules and review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "dedicated-recruiter-extension-of-team": {
+    "title": "Dedicated Recruiter as Extension of Your Team",
+    "group": "hiring",
+    "existing": false,
+    "example": "A manager changes interview requirements after sourcing begins. The recruiter documents the revised brief and confirms the effective date before advancing candidates.",
+    "intro": "This workflow starts with the approved position brief, documented criteria and requisition owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Dedicated Recruiter Assignment",
+        "description": "Confirm the approved position brief, documented criteria and requisition owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Communication and Access Protocol",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Handoff to Hiring Team Interviews",
+        "description": "Prepare the completed handoff and any unresolved items together. A role intake brief, recruiter activity log and pipeline handoff."
+      }
+    ],
+    "deliverable": "A role intake brief, recruiter activity log and pipeline handoff.",
+    "photo": "/service-catalog/dedicated-recruiter-extension-of-team.jpg",
+    "alt": "A quiet moment immediately after the task",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "start": "Bring the approved position brief, documented criteria and requisition owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for dedicated Recruiter as Extension of Your Team?",
+        "answer": "A role intake brief, recruiter activity log and pipeline handoff."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved position brief, documented criteria and requisition owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "background-and-reference-checks": {
+    "title": "Background and Reference Check Coordination",
+    "group": "hiring",
+    "existing": false,
+    "example": "A reference can confirm dates but has no authority to discuss performance. The team logs the answer and routes follow-up under the approved process.",
+    "intro": "This workflow starts with the approved position brief, documented criteria and requisition owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Background check scope",
+        "description": "Confirm the approved position brief, documented criteria and requisition owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Reference check workflow",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Resume claim research and findings",
+        "description": "Prepare the completed handoff and any unresolved items together. A consent and verification completion tracker for authorized reviewers."
+      }
+    ],
+    "deliverable": "A consent and verification completion tracker for authorized reviewers.",
+    "photo": "/service-catalog/background-and-reference-checks.jpg",
+    "alt": "Looking up a reference before making a decision",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "start": "Bring the approved position brief, documented criteria and requisition owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for background and Reference Check Coordination?",
+        "answer": "A consent and verification completion tracker for authorized reviewers."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved position brief, documented criteria and requisition owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "onboarding-coordination": {
+    "title": "Outsourced New Hire Onboarding Coordination",
+    "group": "onboarding",
+    "existing": true,
+    "example": "A new hire has access to email but not their team workspace. The coordinator verifies the request with IT and records the expected handoff.",
+    "intro": "This workflow starts with the approved starter checklist, privacy requirements and current status. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Scope",
+        "description": "pre-start paperwork collection, new hire communication, equipment and system access request coordination, first-week scheduling. Confirm the approved starter checklist, privacy requirements and current status before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Process",
+        "description": "checklist-driven tracking from accepted offer to day one, reminder outreach to new hires and hiring managers, hand-off of completed packets to HR. Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Reporting",
+        "description": "status tracker of paperwork completion, outstanding items, and start-date readiness. Prepare the completed handoff and any unresolved items together. A dated new-hire checklist covering systems, documents and first-week handoffs."
+      }
+    ],
+    "deliverable": "A dated new-hire checklist covering systems, documents and first-week handoffs.",
+    "photo": "/service-catalog/onboarding-coordination.jpg",
+    "alt": "A brief question between two colleagues",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "start": "Bring the approved starter checklist, privacy requirements and current status. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for outsourced New Hire Onboarding Coordination?",
+        "answer": "A dated new-hire checklist covering systems, documents and first-week handoffs."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved starter checklist, privacy requirements and current status. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "hr-quality-assurance-audit-services": {
+    "title": "HR Audit and Quality Assurance Support for Small Business Employers",
+    "group": "records",
+    "existing": false,
+    "example": "A policy acknowledgment is filed as complete but the signed version is unavailable. The assistant captures the missing evidence for the designated HR reviewer.",
+    "intro": "This workflow starts with the authoritative system or original document, access rules and review owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Scope of document and policy review for HR files",
+        "description": "Confirm the authoritative system or original document, access rules and review owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Process and workflow quality checks across HR operations",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Findings log with prioritized corrective action tracking",
+        "description": "Prepare the completed handoff and any unresolved items together. An HR quality review packet with sampled records and documented exceptions."
+      }
+    ],
+    "deliverable": "An HR quality review packet with sampled records and documented exceptions.",
+    "photo": "/service-catalog/hr-quality-assurance-audit-services.jpg",
+    "alt": "Someone retrieving an item from its normal storage",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "start": "Bring the authoritative system or original document, access rules and review owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for hR Audit and Quality Assurance Support for Small Business Employers?",
+        "answer": "An HR quality review packet with sampled records and documented exceptions."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the authoritative system or original document, access rules and review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "compliance-document-management": {
+    "title": "HR Compliance Document Management",
+    "group": "records",
+    "existing": false,
+    "example": "A policy portal contains an older employee handbook and a draft revision. The desk keeps both labeled and asks counsel or HR to confirm the current version.",
+    "intro": "This workflow starts with the authoritative system or original document, access rules and review owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Document library and update request process",
+        "description": "Confirm the authoritative system or original document, access rules and review owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Employment-law notification cadence",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Portal access and permissions",
+        "description": "Prepare the completed handoff and any unresolved items together. A controlled compliance document index with dates, owners and review alerts."
+      }
+    ],
+    "deliverable": "A controlled compliance document index with dates, owners and review alerts.",
+    "photo": "/service-catalog/compliance-document-management.jpg",
+    "alt": "A detail of the actual tools in use",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "start": "Bring the authoritative system or original document, access rules and review owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for hR Compliance Document Management?",
+        "answer": "A controlled compliance document index with dates, owners and review alerts."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the authoritative system or original document, access rules and review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "recruitment-reporting": {
+    "title": "Recruitment Metrics Tracking and Reporting",
+    "group": "hiring",
+    "existing": false,
+    "example": "A requisition reopened after a finalist declined. The report shows both recruiting episodes using the organization's approved count rule.",
+    "intro": "This workflow starts with the approved position brief, documented criteria and requisition owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Time-to-fill and cost-per-hire dashboards",
+        "description": "Confirm the approved position brief, documented criteria and requisition owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Quality of hire tracking",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Periodic reporting cadence and review",
+        "description": "Prepare the completed handoff and any unresolved items together. A recruitment reporting pack with definitions, time ranges and reconciled sources."
+      }
+    ],
+    "deliverable": "A recruitment reporting pack with definitions, time ranges and reconciled sources.",
+    "photo": "/service-catalog/recruitment-reporting.jpg",
+    "alt": "A field note or paper worklist being updated",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "start": "Bring the approved position brief, documented criteria and requisition owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for recruitment Metrics Tracking and Reporting?",
+        "answer": "A recruitment reporting pack with definitions, time ranges and reconciled sources."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved position brief, documented criteria and requisition owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "cv-sourcing": {
+    "title": "CV Sourcing and Resume Database Search Support",
+    "group": "hiring",
+    "existing": false,
+    "example": "Two resumes belong to the same person with materially different dates. The researcher flags the conflict for recruiters before updating the database.",
+    "intro": "This workflow starts with the approved position brief, documented criteria and requisition owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Resume database search methodology",
+        "description": "Confirm the approved position brief, documented criteria and requisition owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Candidate screening criteria",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Quality and delivery metrics",
+        "description": "Prepare the completed handoff and any unresolved items together. A resume review list with query criteria and source attribution."
+      }
+    ],
+    "deliverable": "A resume review list with query criteria and source attribution.",
+    "photo": "/service-catalog/cv-sourcing.jpg",
+    "alt": "Preparing an item for handoff",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "start": "Bring the approved position brief, documented criteria and requisition owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for cV Sourcing and Resume Database Search Support?",
+        "answer": "A resume review list with query criteria and source attribution."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved position brief, documented criteria and requisition owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "sourcing-process-outsourcing": {
+    "title": "Sourcing Process Outsourcing (SPO) for Recruitment Firms",
+    "group": "hiring",
+    "existing": false,
+    "example": "A location preference changes after a candidate is sourced. The team updates the search criteria and holds any affected handoffs for confirmation.",
+    "intro": "This workflow starts with the approved position brief, documented criteria and requisition owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "SPO engagement model",
+        "description": "Confirm the approved position brief, documented criteria and requisition owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Cost-per-hire and overhead impact",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Scalability and flexible capacity",
+        "description": "Prepare the completed handoff and any unresolved items together. A sourcing work queue by requisition with search notes and accepted recruiter handoffs."
+      }
+    ],
+    "deliverable": "A sourcing work queue by requisition with search notes and accepted recruiter handoffs.",
+    "photo": "/service-catalog/sourcing-process-outsourcing.jpg",
+    "alt": "Following up on one missing piece",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "start": "Bring the approved position brief, documented criteria and requisition owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for sourcing Process Outsourcing (SPO) for Recruitment Firms?",
+        "answer": "A sourcing work queue by requisition with search notes and accepted recruiter handoffs."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved position brief, documented criteria and requisition owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "msp-vms-recruitment-support": {
+    "title": "ATS and MSP-VMS Platform Sourcing Support",
+    "group": "hiring",
+    "existing": false,
+    "example": "A vendor portal lists a role as filled while the ATS still accepts applications. The sourcing desk verifies the discrepancy with the requisition owner.",
+    "intro": "This workflow starts with the approved position brief, documented criteria and requisition owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "ATS and job board coverage",
+        "description": "Confirm the approved position brief, documented criteria and requisition owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "MSP-VMS submission workflow",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Dedicated sourcing team structure",
+        "description": "Prepare the completed handoff and any unresolved items together. An ATS and vendor platform status register with submission validation."
+      }
+    ],
+    "deliverable": "An ATS and vendor platform status register with submission validation.",
+    "photo": "/service-catalog/msp-vms-recruitment-support.jpg",
+    "alt": "One person reviewing a routine correction",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "start": "Bring the approved position brief, documented criteria and requisition owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for aTS and MSP-VMS Platform Sourcing Support?",
+        "answer": "An ATS and vendor platform status register with submission validation."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved position brief, documented criteria and requisition owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "full-cycle-rpo": {
+    "title": "Full-Cycle Recruitment Process Outsourcing",
+    "group": "hiring",
+    "existing": false,
+    "example": "An approved hiring funnel has no interview panel owner. The operations lead records the dependency before candidates are contacted about availability.",
+    "intro": "This workflow starts with the approved position brief, documented criteria and requisition owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Dedicated embedded recruitment team",
+        "description": "Confirm the approved position brief, documented criteria and requisition owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Technology platform implementation and management",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Contract terms and pricing models",
+        "description": "Prepare the completed handoff and any unresolved items together. A recruiting stage plan with escalation criteria and manager checkpoints."
+      }
+    ],
+    "deliverable": "A recruiting stage plan with escalation criteria and manager checkpoints.",
+    "photo": "/service-catalog/full-cycle-rpo.jpg",
+    "alt": "An informal walk-through in the working space",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "start": "Bring the approved position brief, documented criteria and requisition owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for full-Cycle Recruitment Process Outsourcing?",
+        "answer": "A recruiting stage plan with escalation criteria and manager checkpoints."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved position brief, documented criteria and requisition owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "project-based-rpo": {
+    "title": "Project RPO for Defined Hiring Initiatives",
+    "group": "hiring",
+    "existing": false,
+    "example": "One position is added after launch. The sponsor confirms scope and priority before the work is added to the project's queue.",
+    "intro": "This workflow starts with the approved position brief, documented criteria and requisition owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Seasonal and campaign hiring",
+        "description": "Confirm the approved position brief, documented criteria and requisition owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "New location opening recruitment",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Defined timelines and deliverables",
+        "description": "Prepare the completed handoff and any unresolved items together. A project recruiting schedule with scoped roles, checkpoints and handover records."
+      }
+    ],
+    "deliverable": "A project recruiting schedule with scoped roles, checkpoints and handover records.",
+    "photo": "/service-catalog/project-based-rpo.jpg",
+    "alt": "Receiving the first work item of a shift",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "start": "Bring the approved position brief, documented criteria and requisition owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for project RPO for Defined Hiring Initiatives?",
+        "answer": "A project recruiting schedule with scoped roles, checkpoints and handover records."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved position brief, documented criteria and requisition owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "selective-rpo": {
+    "title": "Selective RPO for Specific Roles or Functions",
+    "group": "hiring",
+    "existing": false,
+    "example": "A company retains interviews but needs help with sourcing. Both teams agree where the sourcing handoff ends and who owns follow-up.",
+    "intro": "This workflow starts with the approved position brief, documented criteria and requisition owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Partial recruitment process management",
+        "description": "Confirm the approved position brief, documented criteria and requisition owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Role-category focus",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Client-retained vs outsourced functions",
+        "description": "Prepare the completed handoff and any unresolved items together. A modular recruiting brief for selected stages and a handoff record."
+      }
+    ],
+    "deliverable": "A modular recruiting brief for selected stages and a handoff record.",
+    "photo": "/service-catalog/selective-rpo.jpg",
+    "alt": "A check before sending something out",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "start": "Bring the approved position brief, documented criteria and requisition owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for selective RPO for Specific Roles or Functions?",
+        "answer": "A modular recruiting brief for selected stages and a handoff record."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved position brief, documented criteria and requisition owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "manager-coaching-hr": {
+    "title": "Administrative Support for HR Managers",
+    "group": "records",
+    "existing": false,
+    "example": "A manager asks how to document an employee matter. The assistant routes it privately to HR, preserves only the agreed context and tracks the response owner.",
+    "intro": "This workflow starts with the authoritative system or original document, access rules and review owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Leadership Team Synergy Guidance",
+        "description": "Confirm the authoritative system or original document, access rules and review owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Performance Benchmark Design",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Feedback Coaching",
+        "description": "Prepare the completed handoff and any unresolved items together. A manager question log with reference links and scheduled follow-up."
+      }
+    ],
+    "deliverable": "A manager question log with reference links and scheduled follow-up.",
+    "photo": "/service-catalog/manager-coaching-hr.jpg",
+    "alt": "Preparing an item for handoff",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "start": "Bring the authoritative system or original document, access rules and review owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for administrative Support for HR Managers?",
+        "answer": "A manager question log with reference links and scheduled follow-up."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the authoritative system or original document, access rules and review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "hr-questions-support": {
+    "title": "Employee and Leader HR Question Support",
+    "group": "records",
+    "existing": false,
+    "example": "An employee asks a standard benefits question and then discloses health information. The desk uses the designated private channel and routes the case to HR.",
+    "intro": "This workflow starts with the authoritative system or original document, access rules and review owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Employee and manager inquiry intake",
+        "description": "Confirm the authoritative system or original document, access rules and review owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Response process and turnaround",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Escalation to HR leadership",
+        "description": "Prepare the completed handoff and any unresolved items together. An HR inquiry log with approved answers and a restricted escalation path."
+      }
+    ],
+    "deliverable": "An HR inquiry log with approved answers and a restricted escalation path.",
+    "photo": "/service-catalog/hr-questions-support.jpg",
+    "alt": "One person reviewing a routine correction",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "start": "Bring the authoritative system or original document, access rules and review owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for employee and Leader HR Question Support?",
+        "answer": "An HR inquiry log with approved answers and a restricted escalation path."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the authoritative system or original document, access rules and review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "virtual-assistant-staffing": {
+    "title": "Virtual Assistant Staffing and Matching",
+    "group": "onboarding",
+    "existing": false,
+    "example": "A team requests an assistant for both scheduling and confidential personnel work. The reviewer confirms access and scope separately before opening either queue.",
+    "intro": "This workflow starts with the approved starter checklist, privacy requirements and current status. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Assistant sourcing and vetting",
+        "description": "Confirm the approved starter checklist, privacy requirements and current status before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Skill categories available",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Rate and matching process",
+        "description": "Prepare the completed handoff and any unresolved items together. A staffing intake brief, role boundaries and onboarding plan."
+      }
+    ],
+    "deliverable": "A staffing intake brief, role boundaries and onboarding plan.",
+    "photo": "/service-catalog/virtual-assistant-staffing.jpg",
+    "alt": "The person responsible taking a call",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "start": "Bring the approved starter checklist, privacy requirements and current status. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for virtual Assistant Staffing and Matching?",
+        "answer": "A staffing intake brief, role boundaries and onboarding plan."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved starter checklist, privacy requirements and current status. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "hr-offboarding-access-control": {
+    "title": "Staff Departure Access Control for HR Files",
+    "group": "records",
+    "existing": false,
+    "example": "A departing employee owns a shared HR folder. The coordinator obtains the named successor and confirms authorized change instructions before IT acts.",
+    "intro": "This workflow starts with the authoritative system or original document, access rules and review owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Role-based permissions",
+        "description": "Confirm the authoritative system or original document, access rules and review owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Departing staff access revocation",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Reduced local-copy exposure",
+        "description": "Prepare the completed handoff and any unresolved items together. A departure checklist with approved access removal and retained-file receipts."
+      }
+    ],
+    "deliverable": "A departure checklist with approved access removal and retained-file receipts.",
+    "photo": "/service-catalog/hr-offboarding-access-control.jpg",
+    "alt": "An anonymous workstation between appointments",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "start": "Bring the authoritative system or original document, access rules and review owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for staff Departure Access Control for HR Files?",
+        "answer": "A departure checklist with approved access removal and retained-file receipts."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the authoritative system or original document, access rules and review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "hr-policy-development-support": {
+    "title": "Outsourced HR Policy and Procedure Development Support",
+    "group": "records",
+    "existing": false,
+    "example": "A manager's draft uses older wording for a leave policy. The desk records the discrepancy and sends it to HR and counsel for review.",
+    "intro": "This workflow starts with the authoritative system or original document, access rules and review owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Scope of Policy Drafting and Documentation Support",
+        "description": "Confirm the authoritative system or original document, access rules and review owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Review and Revision Workflow with Client Approval",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Delivery Formats and Ongoing Maintenance Support",
+        "description": "Prepare the completed handoff and any unresolved items together. A policy draft register with source documents and sign-off history."
+      }
+    ],
+    "deliverable": "A policy draft register with source documents and sign-off history.",
+    "photo": "/service-catalog/hr-policy-development-support.jpg",
+    "alt": "A practical bottleneck being resolved",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "start": "Bring the authoritative system or original document, access rules and review owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for outsourced HR Policy and Procedure Development Support?",
+        "answer": "A policy draft register with source documents and sign-off history."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the authoritative system or original document, access rules and review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "payroll-data-entry-virtual-assistant": {
+    "title": "Payroll Data Entry & Timesheet Reconciliation Support",
+    "group": "records",
+    "existing": false,
+    "example": "An overtime line arrives after the manager's approval. The assistant flags it for the payroll owner before entering final figures.",
+    "intro": "This workflow starts with the authoritative system or original document, access rules and review owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Scope",
+        "description": "timesheet entry, hours verification, deduction and change-request logging, discrepancy flagging for payroll review. Confirm the authoritative system or original document, access rules and review owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Process",
+        "description": "intake of approved timesheets, line-by-line cross-check against schedules or approvals, escalation of exceptions to the client payroll owner before submission. Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Controls",
+        "description": "documented review steps, confidentiality handling of employee pay data, defined turnaround times and accuracy reporting. Prepare the completed handoff and any unresolved items together. A timesheet exception file and approved payroll input register."
+      }
+    ],
+    "deliverable": "A timesheet exception file and approved payroll input register.",
+    "photo": "/service-catalog/payroll-data-entry-virtual-assistant.jpg",
+    "alt": "Checking a discrepancy against a second source",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "start": "Bring the authoritative system or original document, access rules and review owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for payroll Data Entry & Timesheet Reconciliation Support?",
+        "answer": "A timesheet exception file and approved payroll input register."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the authoritative system or original document, access rules and review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "hr-communication-management": {
+    "title": "Outsourced HR Communications Management Support",
+    "group": "records",
+    "existing": false,
+    "example": "An internal benefit announcement conflicts with the portal date. The coordinator checks the approved timeline before issuing an update.",
+    "intro": "This workflow starts with the authoritative system or original document, access rules and review owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Scope of HR communications covered (announcements, policy updates, benefits notices, onboarding messages)",
+        "description": "Confirm the authoritative system or original document, access rules and review owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Drafting, review and approval workflow with your HR team",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Distribution, tracking and reporting on delivery and engagement",
+        "description": "Prepare the completed handoff and any unresolved items together. An HR communications calendar and distribution approval record."
+      }
+    ],
+    "deliverable": "An HR communications calendar and distribution approval record.",
+    "photo": "/service-catalog/hr-communication-management.jpg",
+    "alt": "A detail of the actual tools in use",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "start": "Bring the authoritative system or original document, access rules and review owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for outsourced HR Communications Management Support?",
+        "answer": "An HR communications calendar and distribution approval record."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the authoritative system or original document, access rules and review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "recruiting-sourcer-virtual-assistant": {
+    "title": "Recruiting Assistant for Candidate Sourcing",
+    "group": "hiring",
+    "existing": false,
+    "example": "A résumé meets the role's stated skills but does not list the required work schedule. The sourcer marks it unknown and routes the question to the recruiter.",
+    "intro": "This workflow starts with the approved position brief, documented criteria and requisition owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Candidate Sourcing and Profile Search",
+        "description": "Confirm the approved position brief, documented criteria and requisition owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Candidate Screening and Validation",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Sourcing Activity Tracking and Reporting",
+        "description": "Prepare the completed handoff and any unresolved items together. A researched candidate shortlist with documented fit criteria and review status."
+      }
+    ],
+    "deliverable": "A researched candidate shortlist with documented fit criteria and review status.",
+    "photo": "/service-catalog/recruiting-sourcer-virtual-assistant.jpg",
+    "alt": "A quiet moment immediately after the task",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "start": "Bring the approved position brief, documented criteria and requisition owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for recruiting Assistant for Candidate Sourcing?",
+        "answer": "A researched candidate shortlist with documented fit criteria and review status."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved position brief, documented criteria and requisition owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "new-hire-onboarding-coordinator-virtual-assistant": {
+    "title": "Virtual Onboarding Coordinator for New Hire Packets",
+    "group": "onboarding",
+    "existing": false,
+    "example": "A file arrives with the wrong employee name. The coordinator uses the approved privacy process and waits for a replacement.",
+    "intro": "This workflow starts with the approved starter checklist, privacy requirements and current status. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Scope",
+        "description": "acting as point of contact for new hires, collecting offer paperwork and I-9/tax/benefit forms for HR review, confirming equipment readiness. Confirm the approved starter checklist, privacy requirements and current status before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Process",
+        "description": "follow-up cadence with new hires, internal coordination with HR, IT and managers, escalation of missing or inconsistent documents. Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Reporting",
+        "description": "onboarding packet completion report by hire, with open items and due dates. Prepare the completed handoff and any unresolved items together. A new-hire packet board showing requested, received and verified items."
+      }
+    ],
+    "deliverable": "A new-hire packet board showing requested, received and verified items.",
+    "photo": "/service-catalog/new-hire-onboarding-coordinator-virtual-assistant.jpg",
+    "alt": "Someone retrieving an item from its normal storage",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "start": "Bring the approved starter checklist, privacy requirements and current status. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for virtual Onboarding Coordinator for New Hire Packets?",
+        "answer": "A new-hire packet board showing requested, received and verified items."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved starter checklist, privacy requirements and current status. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "hris-data-maintenance-virtual-assistant": {
+    "title": "HRIS Data Maintenance & Personnel Action Support",
+    "group": "records",
+    "existing": false,
+    "example": "A promotion changes the reporting manager before payroll has the effective date. The assistant links both requests and asks HR to confirm the update order.",
+    "intro": "This workflow starts with the authoritative system or original document, access rules and review owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Personnel Action Processing and Record Updates",
+        "description": "Confirm the authoritative system or original document, access rules and review owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Weekly HRIS Change Log and Source Request Tracking",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Data Accuracy Checks and Escalation Handling",
+        "description": "Prepare the completed handoff and any unresolved items together. An HRIS change worklist with personnel action source, approver and status."
+      }
+    ],
+    "deliverable": "An HRIS change worklist with personnel action source, approver and status.",
+    "photo": "/service-catalog/hris-data-maintenance-virtual-assistant.jpg",
+    "alt": "A field note or paper worklist being updated",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "start": "Bring the authoritative system or original document, access rules and review owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for hRIS Data Maintenance & Personnel Action Support?",
+        "answer": "An HRIS change worklist with personnel action source, approver and status."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the authoritative system or original document, access rules and review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "lms-compliance-reporting": {
+    "title": "LMS Completion and Compliance Reporting",
+    "group": "learning",
+    "existing": false,
+    "example": "A learner finished a course in the previous system but appears overdue in the new one. The desk routes the missing record to the training owner.",
+    "intro": "This workflow starts with the approved training record, assigned cohort and LMS owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Completion and compliance report types",
+        "description": "Confirm the approved training record, assigned cohort and LMS owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Dashboards for managers, HR and auditors",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Audit-ready training record preparation",
+        "description": "Prepare the completed handoff and any unresolved items together. An LMS report with assignment status, completion evidence and exceptions."
+      }
+    ],
+    "deliverable": "An LMS report with assignment status, completion evidence and exceptions.",
+    "photo": "/service-catalog/lms-compliance-reporting.jpg",
+    "alt": "Preparing the next day’s materials",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "start": "Bring the approved training record, assigned cohort and LMS owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for lMS Completion and Compliance Reporting?",
+        "answer": "An LMS report with assignment status, completion evidence and exceptions."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved training record, assigned cohort and LMS owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "candidate-document-collection": {
+    "title": "Secure Applicant & New Hire Document Collection",
+    "group": "onboarding",
+    "existing": false,
+    "example": "An applicant replies with paperwork over an unapproved channel. The desk directs them to the authorized upload route and follows the handling policy.",
+    "intro": "This workflow starts with the approved starter checklist, privacy requirements and current status. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Secure upload link workflow",
+        "description": "Confirm the approved starter checklist, privacy requirements and current status before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Documents collected (SIN form, government ID, direct deposit)",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Handoff to ATS/HRIS record",
+        "description": "Prepare the completed handoff and any unresolved items together. A secure document intake and completion register with review access controls."
+      }
+    ],
+    "deliverable": "A secure document intake and completion register with review access controls.",
+    "photo": "/service-catalog/candidate-document-collection.jpg",
+    "alt": "A brief question between two colleagues",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "start": "Bring the approved starter checklist, privacy requirements and current status. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for secure Applicant & New Hire Document Collection?",
+        "answer": "A secure document intake and completion register with review access controls."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved starter checklist, privacy requirements and current status. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  }
+}

@@ -1,3 +1,5 @@
+import { MappedServiceBrief, NewPublishedService } from "../published-service-catalog";
+import { publishedSlugs, serviceBriefs } from "../published-service-data";
 import scenarios from '../../service-scenarios.json';
 import { notFound } from 'next/navigation';
 import { Header, Footer, CTA, JsonLd } from '../../components';
@@ -20,18 +22,18 @@ const allServices = [...legacyServices, ...fleetServices.map((service) => ({ ...
 type Params = { params: Promise<{ slug: string }> };
 
 export function generateStaticParams() {
-  return allServices.map((service) => ({ slug: service.slug }));
+  return [...allServices.map((service) => ({ slug: service.slug })), ...publishedSlugs.map((slug) => ({ slug }))];
 }
 
 export async function generateMetadata({ params }: Params) {
-  const { slug } = await params;
+  const { slug } = await params; const mapped = serviceBriefs[slug]; if (mapped) return {title:mapped.title, description:mapped.deliverable, alternates:{canonical:`https://humanresourcesoutsourced.com/services/${slug}`}, openGraph:{title:mapped.title, description:mapped.deliverable, images:[{url:`https://humanresourcesoutsourced.com${mapped.photo}`,alt:mapped.alt}]}};
   const service = allServices.find((item) => item.slug === slug);
   if (!service) return { title: 'Not found' };
   return { title: service.title, description: service.desc, alternates: { canonical: `/services/${slug}` } };
 }
 
 export default async function Service({ params }: Params) {
-  const { slug } = await params;
+  const { slug } = await params; const brief = serviceBriefs[slug]; if (brief && !brief.existing) return <><Header/><main id="main-content" tabIndex={-1}><NewPublishedService service={brief} /></main><Footer/></>;
   const service = allServices.find((item) => item.slug === slug);
   if (!service) notFound();
   const serviceHero = servicePhotography[service.slug];
@@ -54,7 +56,7 @@ export default async function Service({ params }: Params) {
       <section className="service-hero">
         <div className="container service-hero-grid">
           <div><p className="eyebrow">Philippines-based human resources support</p><h1>{service.title}</h1><p className="lead">{service.desc}</p><div className="actions"><a className="btn primary" href="/contact-us">Discuss this service</a><a className="btn secondary" href="#service-brief">Review the service brief</a></div></div>
-          <figure className="service-hero-media"><img src={serviceHero.src} alt={serviceHero.alt} width="1200" height="800" loading="eager" /><figcaption>A practical view of the records, handoffs, and review points involved in {role}.</figcaption></figure>
+          <figure className="service-hero-media"><img src={brief?.photo ?? serviceHero.src} alt={brief?.alt ?? serviceHero.alt} width="1200" height="800" loading="eager" /><figcaption>A practical view of the records, handoffs, and review points involved in {role}.</figcaption></figure>
         </div>
       </section>
 
@@ -75,7 +77,9 @@ export default async function Service({ params }: Params) {
         <section className="service-related"><p className="eyebrow">Related services</p><h2>Compare adjacent HR support lanes</h2><div>{related.map((item) => <a href={`/services/${item.slug}`} key={item.slug}><strong>{item.title}</strong><span>{item.desc}</span></a>)}</div></section>
       </div>
       <CTA />
-    </main>
+
+      <MappedServiceBrief slug={slug} />
+</main>
     <Footer />
   </>;
 }
