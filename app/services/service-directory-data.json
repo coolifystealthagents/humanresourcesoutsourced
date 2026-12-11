@@ -1,0 +1,242 @@
+[
+  {
+    "name": "People & staffing",
+    "items": [
+      {
+        "path": "/services/candidate-screening",
+        "title": "Candidate Screening Administration",
+        "image": "/service-catalog/candidate-screening.jpg"
+      },
+      {
+        "path": "/services/candidate-sourcing",
+        "title": "Candidate Sourcing",
+        "image": "/optimization/hr-candidate-sourcing.jpg"
+      },
+      {
+        "path": "/services/dedicated-recruiter-extension-of-team",
+        "title": "Dedicated Recruiter as Extension of Your Team",
+        "image": "/service-catalog/dedicated-recruiter-extension-of-team.jpg"
+      },
+      {
+        "path": "/services/hr-questions-support",
+        "title": "Employee and Leader HR Question Support",
+        "image": "/service-catalog/hr-questions-support.jpg"
+      },
+      {
+        "path": "/services/customer-support",
+        "title": "Employee support desk",
+        "image": "/optimization/hr-customer-support.jpg"
+      },
+      {
+        "path": "/services/full-cycle-rpo",
+        "title": "Full-Cycle Recruitment Process Outsourcing",
+        "image": "/service-catalog/full-cycle-rpo.jpg"
+      },
+      {
+        "path": "/services/interview-coordination",
+        "title": "Interview Coordination",
+        "image": "/optimization/hr-interview-coordination.jpg"
+      },
+      {
+        "path": "/services/offer-and-onboarding-support",
+        "title": "Offer Administration and Onboarding Support",
+        "image": "/service-catalog/offer-and-onboarding-support.jpg"
+      },
+      {
+        "path": "/services/onboarding-coordination",
+        "title": "Onboarding Coordination",
+        "image": "/service-catalog/onboarding-coordination.jpg"
+      },
+      {
+        "path": "/services/project-based-rpo",
+        "title": "Project RPO for Defined Hiring Initiatives",
+        "image": "/service-catalog/project-based-rpo.jpg"
+      },
+      {
+        "path": "/services/admin-support",
+        "title": "Recruiting admin support",
+        "image": "/optimization/hr-admin-support.jpg"
+      },
+      {
+        "path": "/services/recruiting-sourcer-virtual-assistant",
+        "title": "Recruiting Assistant for Candidate Sourcing",
+        "image": "/service-catalog/recruiting-sourcer-virtual-assistant.jpg"
+      },
+      {
+        "path": "/services/sourcing-process-outsourcing",
+        "title": "Sourcing Process Outsourcing (SPO) for Recruitment Firms",
+        "image": "/service-catalog/sourcing-process-outsourcing.jpg"
+      },
+      {
+        "path": "/services/hr-offboarding-access-control",
+        "title": "Staff Departure Access Control for HR Files",
+        "image": "/service-catalog/hr-offboarding-access-control.jpg"
+      },
+      {
+        "path": "/services/virtual-assistant-staffing",
+        "title": "Virtual Assistant Staffing and Matching",
+        "image": "/service-catalog/virtual-assistant-staffing.jpg"
+      },
+      {
+        "path": "/services/new-hire-onboarding-coordinator-virtual-assistant",
+        "title": "Virtual Onboarding Coordinator for New Hire Packets",
+        "image": "/service-catalog/new-hire-onboarding-coordinator-virtual-assistant.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Projects & operations",
+    "items": [
+      {
+        "path": "/services/manager-coaching-hr",
+        "title": "Administrative Support for HR Managers",
+        "image": "/service-catalog/manager-coaching-hr.jpg"
+      },
+      {
+        "path": "/services/background-and-reference-checks",
+        "title": "Background and Reference Check Coordination",
+        "image": "/service-catalog/background-and-reference-checks.jpg"
+      },
+      {
+        "path": "/services/benefits-administration-support",
+        "title": "Benefits Administration Support",
+        "image": "/optimization/hr-benefits-administration.jpg"
+      },
+      {
+        "path": "/services/cv-sourcing",
+        "title": "CV Sourcing and Resume Database Search Support",
+        "image": "/service-catalog/cv-sourcing.jpg"
+      },
+      {
+        "path": "/services/hr-help-desk-support",
+        "title": "HR Help Desk Support",
+        "image": "/optimization/hr-hr-help-desk.jpg"
+      },
+      {
+        "path": "/services/operations-support",
+        "title": "HR operations support",
+        "image": "/service-catalog/operations-support.jpg"
+      },
+      {
+        "path": "/services/hris-data-maintenance-virtual-assistant",
+        "title": "HRIS Data Maintenance & Personnel Action Support",
+        "image": "/service-catalog/hris-data-maintenance-virtual-assistant.jpg"
+      },
+      {
+        "path": "/services/learning-administration",
+        "title": "Learning Administration",
+        "image": "/service-catalog/learning-administration.jpg"
+      },
+      {
+        "path": "/services/offboarding-coordination",
+        "title": "Offboarding Coordination",
+        "image": "/optimization/hr-offboarding-coordination.jpg"
+      },
+      {
+        "path": "/services/performance-review-administration",
+        "title": "Performance Review Administration",
+        "image": "/optimization/hr-performance-review.jpg"
+      },
+      {
+        "path": "/services/selective-rpo",
+        "title": "Selective RPO for Specific Roles or Functions",
+        "image": "/service-catalog/selective-rpo.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Finance & billing",
+    "items": [
+      {
+        "path": "/services/payroll-data-entry-virtual-assistant",
+        "title": "Payroll Data Entry & Timesheet Reconciliation Support",
+        "image": "/service-catalog/payroll-data-entry-virtual-assistant.jpg"
+      },
+      {
+        "path": "/services/payroll-preparation-support",
+        "title": "Payroll Preparation Support",
+        "image": "/optimization/hr-payroll-preparation.jpg"
+      },
+      {
+        "path": "/services/candidate-document-collection",
+        "title": "Secure Applicant & New Hire Document Collection",
+        "image": "/service-catalog/candidate-document-collection.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Records & reporting",
+    "items": [
+      {
+        "path": "/services/employee-records-administration",
+        "title": "Employee Records Administration",
+        "image": "/service-catalog/employee-records-administration.jpg"
+      },
+      {
+        "path": "/services/hr-quality-assurance-audit-services",
+        "title": "HR Audit and Quality Assurance Support for Small Business Employers",
+        "image": "/service-catalog/hr-quality-assurance-audit-services.jpg"
+      },
+      {
+        "path": "/services/compliance-document-management",
+        "title": "HR Compliance Document Management",
+        "image": "/service-catalog/compliance-document-management.jpg"
+      },
+      {
+        "path": "/services/hr-operations-audit",
+        "title": "HR Operations and Process Audit",
+        "image": "/service-catalog/hr-operations-audit.jpg"
+      },
+      {
+        "path": "/services/reporting-and-qa",
+        "title": "HR reporting and QA",
+        "image": "/optimization/hr-reporting-and-qa.jpg"
+      },
+      {
+        "path": "/services/hris-document-preparation",
+        "title": "HRIS Document Organization & Upload Preparation",
+        "image": "/service-catalog/hris-document-preparation.jpg"
+      },
+      {
+        "path": "/services/lms-compliance-reporting",
+        "title": "LMS Completion and Compliance Reporting",
+        "image": "/service-catalog/lms-compliance-reporting.jpg"
+      },
+      {
+        "path": "/services/employee-onboarding-documentation-audit",
+        "title": "New Employee Onboarding Documentation Review",
+        "image": "/service-catalog/employee-onboarding-documentation-audit.jpg"
+      },
+      {
+        "path": "/services/recruitment-reporting",
+        "title": "Recruitment Metrics Tracking and Reporting",
+        "image": "/service-catalog/recruitment-reporting.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Clients & communication",
+    "items": [
+      {
+        "path": "/services/hr-communication-management",
+        "title": "Outsourced HR Communications Management Support",
+        "image": "/service-catalog/hr-communication-management.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Systems & delivery",
+    "items": [
+      {
+        "path": "/services/msp-vms-recruitment-support",
+        "title": "ATS and MSP-VMS Platform Sourcing Support",
+        "image": "/service-catalog/msp-vms-recruitment-support.jpg"
+      },
+      {
+        "path": "/services/hr-policy-development-support",
+        "title": "Outsourced HR Policy and Procedure Development Support",
+        "image": "/service-catalog/hr-policy-development-support.jpg"
+      }
+    ]
+  }
+]
