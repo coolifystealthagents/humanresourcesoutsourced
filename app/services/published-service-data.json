@@ -17,12 +17,16 @@
       {
         "title": "Turnaround and reporting cadence",
         "description": "Prepare the completed handoff and any unresolved items together. A queue of open HR actions with source, access controls and reviewer assignments."
+      },
+      {
+        "title": "Make recurring HR tasks visible by owner",
+        "description": "Start with the task catalog, due-date calendar, and process owners. Record task frequency and expected document before moving work to a processing queue."
       }
     ],
     "deliverable": "A queue of open HR actions with source, access controls and reviewer assignments.",
     "photo": "/service-catalog/operations-support.jpg",
     "alt": "Sorting completed and outstanding work",
-    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules. The review packet contains a live workboard with recurring tasks and exceptions. Each completed task has a dated output and any blocked task has a named owner.",
     "start": "Bring the authoritative system or original document, access rules and review owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -32,6 +36,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authoritative system or original document, access rules and review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For repeated requests with conflicting priorities, keep the item open. Send the original records and the decision needed to the HR operations manager, then record the resolution in the handoff."
       }
     ]
   },
@@ -53,12 +61,16 @@
       {
         "title": "Consistent access and retention rules",
         "description": "Prepare the completed handoff and any unresolved items together. A personnel records index with permission, retention and missing-record notes."
+      },
+      {
+        "title": "Preserve record history when files change",
+        "description": "Start with the personnel file index, access roles, and authorized update requests. Record the version and record owner before moving an approved document into the active file."
       }
     ],
     "deliverable": "A personnel records index with permission, retention and missing-record notes.",
     "photo": "/service-catalog/employee-records-administration.jpg",
     "alt": "The person responsible taking a call",
-    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules. The review packet contains a versioned filing log and unresolved document queue. The approved file version and its source can be located by authorized staff.",
     "start": "Bring the authoritative system or original document, access rules and review owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -68,6 +80,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authoritative system or original document, access rules and review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a document with an unclear employee reference or retention category, keep the item open. Send the original records and the decision needed to the personnel records custodian, then record the resolution in the handoff."
       }
     ]
   },
@@ -133,12 +149,16 @@
       {
         "title": "New-hire documentation completeness findings",
         "description": "Prepare the completed handoff and any unresolved items together. An onboarding packet tracker with required items and approved exceptions."
+      },
+      {
+        "title": "Review document readiness by cohort",
+        "description": "Start with the cohort roster, onboarding checklist, and approved stored files. Verify the required document types against the file index before recording the review."
       }
     ],
     "deliverable": "An onboarding packet tracker with required items and approved exceptions.",
     "photo": "/service-catalog/employee-onboarding-documentation-audit.jpg",
     "alt": "An anonymous workstation between appointments",
-    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules. The review packet contains a document exception report with due dates and access-safe references. Each missing or incorrect record is assigned for authorized correction.",
     "start": "Bring the approved starter checklist, privacy requirements and current status. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -148,6 +168,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved starter checklist, privacy requirements and current status. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a form missing a signature or filed under the wrong employee, keep the item open. Send the original records and the decision needed to the onboarding records owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -169,12 +193,16 @@
       {
         "title": "Pre-upload quality checks",
         "description": "Prepare the completed handoff and any unresolved items together. An HRIS upload queue with naming, access and completeness checks."
+      },
+      {
+        "title": "Use the right approved format for each HRIS record",
+        "description": "Start with document templates, required fields, and the HRIS update rules. Check that the form version and employee ID match the authoritative record before submitting."
       }
     ],
     "deliverable": "An HRIS upload queue with naming, access and completeness checks.",
     "photo": "/service-catalog/hris-document-preparation.jpg",
     "alt": "Checking a discrepancy against a second source",
-    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules. The review packet contains a batch of versioned forms and an exceptions register. The owner can validate the record identifier and the source of each proposed change.",
     "start": "Bring the authoritative system or original document, access rules and review owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -184,6 +212,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authoritative system or original document, access rules and review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a document field conflict that changes the intended record, keep the item open. Send the original records and the decision needed to the HRIS reviewer, then record the resolution in the handoff."
       }
     ]
   },
@@ -205,12 +237,16 @@
       {
         "title": "Permissions and access configuration",
         "description": "Prepare the completed handoff and any unresolved items together. An LMS enrollment and completion register with learner support notes."
+      },
+      {
+        "title": "Keep training enrollment and completion separate",
+        "description": "Start with the course roster, approved due dates, and completion evidence rules. Reconcile attendance and LMS completion before updating the current training register."
       }
     ],
     "deliverable": "An LMS enrollment and completion register with learner support notes.",
     "photo": "/service-catalog/learning-administration.jpg",
     "alt": "Finishing the last open item before leaving",
-    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules. The review packet contains a status report with source evidence and outstanding assignments. Managers can see which completions are confirmed and which require review.",
     "start": "Bring the approved training record, assigned cohort and LMS owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -220,6 +256,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved training record, assigned cohort and LMS owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a course marked complete without accepted proof, keep the item open. Send the original records and the decision needed to the learning administrator, then record the resolution in the handoff."
       }
     ]
   },
@@ -241,12 +281,16 @@
       {
         "title": "Handoff to HR and hiring managers",
         "description": "Prepare the completed handoff and any unresolved items together. An offer status and onboarding dependency tracker for recruiter review."
+      },
+      {
+        "title": "Keep draft offers and start logistics distinct",
+        "description": "Start with the approved offer details, sign-off path, and readiness checklist. Prepare the requested paperwork and cross-reference start logistics only after the owner confirms the offer version."
       }
     ],
     "deliverable": "An offer status and onboarding dependency tracker for recruiter review.",
     "photo": "/service-catalog/offer-and-onboarding-support.jpg",
     "alt": "A practical bottleneck being resolved",
-    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules. The review packet contains a versioned packet and onboarding checklist. A reviewer can tell which terms were approved and which tasks still depend on acceptance.",
     "start": "Bring the approved position brief, documented criteria and requisition owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -256,6 +300,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved position brief, documented criteria and requisition owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a start date change while approvals are still pending, keep the item open. Send the original records and the decision needed to the authorized HR or hiring owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -277,12 +325,16 @@
       {
         "title": "Improvement recommendations",
         "description": "Prepare the completed handoff and any unresolved items together. A process review map, sampled exceptions and action owners."
+      },
+      {
+        "title": "Use a process map to organize audit evidence",
+        "description": "Start with the workflow inventory, intake rules, and known exception queues. Sample current work and record where requests leave or bypass the documented path."
       }
     ],
     "deliverable": "A process review map, sampled exceptions and action owners.",
     "photo": "/service-catalog/hr-operations-audit.jpg",
     "alt": "A colleague explaining one small detail",
-    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules. The review packet contains a workflow review with evidence links and prioritized open findings. The sponsor can distinguish a one-off issue from a repeatable process gap.",
     "start": "Bring the authoritative system or original document, access rules and review owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -292,6 +344,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authoritative system or original document, access rules and review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a recurring exception with no named owner, keep the item open. Send the original records and the decision needed to the process sponsor, then record the resolution in the handoff."
       }
     ]
   },
@@ -313,12 +369,16 @@
       {
         "title": "Handoff to Hiring Team Interviews",
         "description": "Prepare the completed handoff and any unresolved items together. A role intake brief, recruiter activity log and pipeline handoff."
+      },
+      {
+        "title": "Agree on ownership from intake to handoff",
+        "description": "Start with open requisitions, hiring lead names, ATS permissions, and review cadence. Assign each active role a recruiter and a clear milestone before taking over a queue."
       }
     ],
     "deliverable": "A role intake brief, recruiter activity log and pipeline handoff.",
     "photo": "/service-catalog/dedicated-recruiter-extension-of-team.jpg",
     "alt": "A quiet moment immediately after the task",
-    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules. The review packet contains an ownership roster and requisition status log. Every candidate conversation has a single current owner.",
     "start": "Bring the approved position brief, documented criteria and requisition owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -328,6 +388,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved position brief, documented criteria and requisition owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For two teams contacting the same candidate, keep the item open. Send the original records and the decision needed to the internal recruiting lead, then record the resolution in the handoff."
       }
     ]
   },
@@ -393,12 +457,16 @@
       {
         "title": "Reporting",
         "description": "status tracker of paperwork completion, outstanding items, and start-date readiness. Prepare the completed handoff and any unresolved items together. A dated new-hire checklist covering systems, documents and first-week handoffs."
+      },
+      {
+        "title": "Verify day-one dependencies early",
+        "description": "Start with the confirmed start date, workspace or shipment details, and access owners. Track training, equipment, and account requests as separate dependencies with deadlines."
       }
     ],
     "deliverable": "A dated new-hire checklist covering systems, documents and first-week handoffs.",
     "photo": "/service-catalog/onboarding-coordination.jpg",
     "alt": "A brief question between two colleagues",
-    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules. The review packet contains a readiness board with confirmed dates and blockers. A manager can see which day-one tasks can proceed and who owns the rest.",
     "start": "Bring the approved starter checklist, privacy requirements and current status. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -408,6 +476,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved starter checklist, privacy requirements and current status. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a missing equipment delivery or unanswered access request, keep the item open. Send the original records and the decision needed to the onboarding lead, then record the resolution in the handoff."
       }
     ]
   },
@@ -429,12 +501,16 @@
       {
         "title": "Findings log with prioritized corrective action tracking",
         "description": "Prepare the completed handoff and any unresolved items together. An HR quality review packet with sampled records and documented exceptions."
+      },
+      {
+        "title": "Audit a defined sample of HR work",
+        "description": "Start with the current SOP, sample requirements, and evidence access limits. Compare sampled cases against the same checkpoints and document gaps by policy reference."
       }
     ],
     "deliverable": "An HR quality review packet with sampled records and documented exceptions.",
     "photo": "/service-catalog/hr-quality-assurance-audit-services.jpg",
     "alt": "Someone retrieving an item from its normal storage",
-    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules. The review packet contains a findings register with causes awaiting review and assigned follow-up. Every finding can be traced to a sample and an approved criterion.",
     "start": "Bring the authoritative system or original document, access rules and review owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -444,6 +520,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authoritative system or original document, access rules and review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a gap that could arise from an ambiguous control, keep the item open. Send the original records and the decision needed to the HR quality lead, then record the resolution in the handoff."
       }
     ]
   },
@@ -465,12 +545,16 @@
       {
         "title": "Portal access and permissions",
         "description": "Prepare the completed handoff and any unresolved items together. A controlled compliance document index with dates, owners and review alerts."
+      },
+      {
+        "title": "Separate policy records from proof of completion",
+        "description": "Start with the controlled document inventory, version dates, and responsible reviewers. Link signed acknowledgments or other approved evidence to the policy version they reference."
       }
     ],
     "deliverable": "A controlled compliance document index with dates, owners and review alerts.",
     "photo": "/service-catalog/compliance-document-management.jpg",
     "alt": "A detail of the actual tools in use",
-    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules. The review packet contains a version and evidence register with open discrepancies. The reviewer can trace each record without asserting compliance from incomplete evidence.",
     "start": "Bring the authoritative system or original document, access rules and review owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -480,6 +564,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authoritative system or original document, access rules and review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a statement that references a superseded version, keep the item open. Send the original records and the decision needed to the compliance records owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -501,12 +589,16 @@
       {
         "title": "Periodic reporting cadence and review",
         "description": "Prepare the completed handoff and any unresolved items together. A recruitment reporting pack with definitions, time ranges and reconciled sources."
+      },
+      {
+        "title": "Keep recruitment figures tied to definitions",
+        "description": "Start with the requisition list, ATS export, and definitions for recruiting stages. Check counts against distinct candidates and requisitions before comparing periods."
       }
     ],
     "deliverable": "A recruitment reporting pack with definitions, time ranges and reconciled sources.",
     "photo": "/service-catalog/recruitment-reporting.jpg",
     "alt": "A field note or paper worklist being updated",
-    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules. The review packet contains a consistent stage report and methodology note. Managers can reproduce the counts and understand which definitions changed.",
     "start": "Bring the approved position brief, documented criteria and requisition owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -516,6 +608,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved position brief, documented criteria and requisition owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For an unexpected change in counts caused by a stage redefinition, keep the item open. Send the original records and the decision needed to the talent operations owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -537,12 +633,16 @@
       {
         "title": "Quality and delivery metrics",
         "description": "Prepare the completed handoff and any unresolved items together. A resume review list with query criteria and source attribution."
+      },
+      {
+        "title": "Keep search results reviewable by role",
+        "description": "Start with the role keywords, comparable job titles, and approved résumé sources. Log the relevant experience from the profile and link the supporting record before queueing it for review."
       }
     ],
     "deliverable": "A resume review list with query criteria and source attribution.",
     "photo": "/service-catalog/cv-sourcing.jpg",
     "alt": "Preparing an item for handoff",
-    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules. The review packet contains a candidate inventory with objective evidence and open questions. Reviewers can verify every listed criterion against a source.",
     "start": "Bring the approved position brief, documented criteria and requisition owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -552,6 +652,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved position brief, documented criteria and requisition owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a role criterion absent from a résumé, keep the item open. Send the original records and the decision needed to the recruiter, then record the resolution in the handoff."
       }
     ]
   },
@@ -573,12 +677,16 @@
       {
         "title": "Scalability and flexible capacity",
         "description": "Prepare the completed handoff and any unresolved items together. A sourcing work queue by requisition with search notes and accepted recruiter handoffs."
+      },
+      {
+        "title": "Separate sourcing activity from candidate disposition",
+        "description": "Start with the kickoff scorecard, channel list, and ATS ownership rules. Document the search universe, update exclusions, and deliver a deduplicated review batch."
       }
     ],
     "deliverable": "A sourcing work queue by requisition with search notes and accepted recruiter handoffs.",
     "photo": "/service-catalog/sourcing-process-outsourcing.jpg",
     "alt": "Following up on one missing piece",
-    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules. The review packet contains a search log and matched-profile queue. The owner can reproduce the search and understand why items are in the queue.",
     "start": "Bring the approved position brief, documented criteria and requisition owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -588,6 +696,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved position brief, documented criteria and requisition owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For criteria that are too broad to produce consistent matches, keep the item open. Send the original records and the decision needed to the internal talent lead, then record the resolution in the handoff."
       }
     ]
   },
@@ -609,12 +721,16 @@
       {
         "title": "Dedicated sourcing team structure",
         "description": "Prepare the completed handoff and any unresolved items together. An ATS and vendor platform status register with submission validation."
+      },
+      {
+        "title": "Reconcile vendor submissions to requisition IDs",
+        "description": "Start with the open VMS requisitions, vendor rules, and submission checklist. Check each submission for current role ID, candidate record, and required attachments."
       }
     ],
     "deliverable": "An ATS and vendor platform status register with submission validation.",
     "photo": "/service-catalog/msp-vms-recruitment-support.jpg",
     "alt": "One person reviewing a routine correction",
-    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules. The review packet contains a vendor submission log with duplicates held for review. Each accepted submission can be traced to the current requisition and receipt.",
     "start": "Bring the approved position brief, documented criteria and requisition owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -624,6 +740,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved position brief, documented criteria and requisition owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a candidate already submitted through another supplier, keep the item open. Send the original records and the decision needed to the designated MSP program lead, then record the resolution in the handoff."
       }
     ]
   },
@@ -645,12 +765,16 @@
       {
         "title": "Contract terms and pricing models",
         "description": "Prepare the completed handoff and any unresolved items together. A recruiting stage plan with escalation criteria and manager checkpoints."
+      },
+      {
+        "title": "Make each recruiting stage reviewable",
+        "description": "Start with the approved hiring plan, job intake, interview steps, and recruiter assignments. Record the stage evidence and next internal decision alongside each active requisition."
       }
     ],
     "deliverable": "A recruiting stage plan with escalation criteria and manager checkpoints.",
     "photo": "/service-catalog/full-cycle-rpo.jpg",
     "alt": "An informal walk-through in the working space",
-    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules. The review packet contains a requisition tracker and decision log from intake through handoff. The tracker clearly shows stage, evidence, approver, and items awaiting action.",
     "start": "Bring the approved position brief, documented criteria and requisition owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -660,6 +784,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved position brief, documented criteria and requisition owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a role specification changing after interviews begin, keep the item open. Send the original records and the decision needed to the hiring lead, then record the resolution in the handoff."
       }
     ]
   },
@@ -681,12 +809,16 @@
       {
         "title": "Defined timelines and deliverables",
         "description": "Prepare the completed handoff and any unresolved items together. A project recruiting schedule with scoped roles, checkpoints and handover records."
+      },
+      {
+        "title": "Set defined outputs for a recruiting project",
+        "description": "Start with the project requisitions, delivery criteria, and reporting window. Prioritize the approved role list and track changes to workload and screening stages."
       }
     ],
     "deliverable": "A project recruiting schedule with scoped roles, checkpoints and handover records.",
     "photo": "/service-catalog/project-based-rpo.jpg",
     "alt": "Receiving the first work item of a shift",
-    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules. The review packet contains a weekly project packet and scoped request log. The owner can compare the agreed deliverables with accepted work and open changes.",
     "start": "Bring the approved position brief, documented criteria and requisition owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -696,6 +828,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved position brief, documented criteria and requisition owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a request that adds a role or changes the project deadline, keep the item open. Send the original records and the decision needed to the project hiring sponsor, then record the resolution in the handoff."
       }
     ]
   },
@@ -717,12 +853,16 @@
       {
         "title": "Client-retained vs outsourced functions",
         "description": "Prepare the completed handoff and any unresolved items together. A modular recruiting brief for selected stages and a handoff record."
+      },
+      {
+        "title": "Define the boundary of the outsourced recruiting stage",
+        "description": "Start with the role requirements, recruiting stages, and internal ownership map. Place each requisition into the approved stage and record the exit criteria before starting work."
       }
     ],
     "deliverable": "A modular recruiting brief for selected stages and a handoff record.",
     "photo": "/service-catalog/selective-rpo.jpg",
     "alt": "A check before sending something out",
-    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules. The review packet contains a scoped stage queue and stage handoff packet. Internal recruiters can identify precisely where to take over.",
     "start": "Bring the approved position brief, documented criteria and requisition owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -732,6 +872,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved position brief, documented criteria and requisition owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a request to extend the team's scope to another stage, keep the item open. Send the original records and the decision needed to the internal recruiting sponsor, then record the resolution in the handoff."
       }
     ]
   },
@@ -753,12 +897,16 @@
       {
         "title": "Feedback Coaching",
         "description": "Prepare the completed handoff and any unresolved items together. A manager question log with reference links and scheduled follow-up."
+      },
+      {
+        "title": "Prepare a focused manager coaching record",
+        "description": "Start with the approved coaching framework, authorized notes, and follow-up schedule. Group observations by agreed behavior and capture the manager's documented next action."
       }
     ],
     "deliverable": "A manager question log with reference links and scheduled follow-up.",
     "photo": "/service-catalog/manager-coaching-hr.jpg",
     "alt": "Preparing an item for handoff",
-    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules. The review packet contains a confidential session agenda and action summary. The authorized reviewer can separate recorded facts, coaching follow-ups, and formal decisions.",
     "start": "Bring the authoritative system or original document, access rules and review owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -768,6 +916,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authoritative system or original document, access rules and review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a concern that requires formal HR review, keep the item open. Send the original records and the decision needed to the responsible HR partner, then record the resolution in the handoff."
       }
     ]
   },
@@ -789,12 +941,16 @@
       {
         "title": "Escalation to HR leadership",
         "description": "Prepare the completed handoff and any unresolved items together. An HR inquiry log with approved answers and a restricted escalation path."
+      },
+      {
+        "title": "Classify employee questions for the right reviewer",
+        "description": "Start with the policy library, contact channels, and escalation register. Cite the approved source in routine answers and record unresolved questions in the help queue."
       }
     ],
     "deliverable": "An HR inquiry log with approved answers and a restricted escalation path.",
     "photo": "/service-catalog/hr-questions-support.jpg",
     "alt": "One person reviewing a routine correction",
-    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules. The review packet contains a sourced answer log and unresolved question list. The reviewer can find the policy version and the original question.",
     "start": "Bring the authoritative system or original document, access rules and review owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -804,6 +960,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authoritative system or original document, access rules and review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For conflicting or outdated policy language, keep the item open. Send the original records and the decision needed to the assigned HR partner, then record the resolution in the handoff."
       }
     ]
   },
@@ -869,12 +1029,16 @@
       {
         "title": "Reduced local-copy exposure",
         "description": "Prepare the completed handoff and any unresolved items together. A departure checklist with approved access removal and retained-file receipts."
+      },
+      {
+        "title": "Reconcile access requests with the departure plan",
+        "description": "Start with the authorized exit notice, application inventory, and owner roster. Track removal requests against confirmed dates and require completion evidence from application owners."
       }
     ],
     "deliverable": "A departure checklist with approved access removal and retained-file receipts.",
     "photo": "/service-catalog/hr-offboarding-access-control.jpg",
     "alt": "An anonymous workstation between appointments",
-    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules. The review packet contains an access handoff register with acknowledged tickets and pending tasks. Each request is recorded, authorized, and traceable to the appropriate system owner.",
     "start": "Bring the authoritative system or original document, access rules and review owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -884,6 +1048,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authoritative system or original document, access rules and review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For an account or service owned by a departing employee, keep the item open. Send the original records and the decision needed to the HR and IT owners designated for offboarding, then record the resolution in the handoff."
       }
     ]
   },
@@ -905,12 +1073,16 @@
       {
         "title": "Delivery Formats and Ongoing Maintenance Support",
         "description": "Prepare the completed handoff and any unresolved items together. A policy draft register with source documents and sign-off history."
+      },
+      {
+        "title": "Make policy drafts easy to review by revision",
+        "description": "Start with existing approved policies, requested changes, and review deadlines. Prepare a clean and marked revision that highlights each source and unresolved question."
       }
     ],
     "deliverable": "A policy draft register with source documents and sign-off history.",
     "photo": "/service-catalog/hr-policy-development-support.jpg",
     "alt": "A practical bottleneck being resolved",
-    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules. The review packet contains a working draft and decision register. The approver can identify the proposed changes and distinguish them from existing policy.",
     "start": "Bring the authoritative system or original document, access rules and review owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -920,6 +1092,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authoritative system or original document, access rules and review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a change involving a legal or employment decision, keep the item open. Send the original records and the decision needed to the authorized HR and legal reviewers, then record the resolution in the handoff."
       }
     ]
   },
@@ -941,12 +1117,16 @@
       {
         "title": "Controls",
         "description": "documented review steps, confidentiality handling of employee pay data, defined turnaround times and accuracy reporting. Prepare the completed handoff and any unresolved items together. A timesheet exception file and approved payroll input register."
+      },
+      {
+        "title": "Validate payroll source records before entry",
+        "description": "Start with approved time records, employee IDs, and the pay calendar. Compare source fields and cutoffs before creating a staged entry for reviewer approval."
       }
     ],
     "deliverable": "A timesheet exception file and approved payroll input register.",
     "photo": "/service-catalog/payroll-data-entry-virtual-assistant.jpg",
     "alt": "Checking a discrepancy against a second source",
-    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules. The review packet contains an entry register with source references and open corrections. The staged totals match approved inputs and clearly flag unresolved lines.",
     "start": "Bring the authoritative system or original document, access rules and review owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -956,6 +1136,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authoritative system or original document, access rules and review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a missing authorization or duplicate time line, keep the item open. Send the original records and the decision needed to the payroll reviewer, then record the resolution in the handoff."
       }
     ]
   },
@@ -977,12 +1161,16 @@
       {
         "title": "Distribution, tracking and reporting on delivery and engagement",
         "description": "Prepare the completed handoff and any unresolved items together. An HR communications calendar and distribution approval record."
+      },
+      {
+        "title": "Track the approved message and its audience",
+        "description": "Start with the HR announcement brief, channel list, and approval instructions. Verify the effective date and audience segmentation before preparing the distribution record."
       }
     ],
     "deliverable": "An HR communications calendar and distribution approval record.",
     "photo": "/service-catalog/hr-communication-management.jpg",
     "alt": "A detail of the actual tools in use",
-    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules. The review packet contains an approved dispatch plan and reply routing record. The same revision and correct audience appear in the send log.",
     "start": "Bring the authoritative system or original document, access rules and review owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -992,6 +1180,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authoritative system or original document, access rules and review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a policy update that affects only certain teams or locations, keep the item open. Send the original records and the decision needed to the HR communications owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -1013,12 +1205,16 @@
       {
         "title": "Sourcing Activity Tracking and Reporting",
         "description": "Prepare the completed handoff and any unresolved items together. A researched candidate shortlist with documented fit criteria and review status."
+      },
+      {
+        "title": "Prepare profile evidence for recruiter review",
+        "description": "Start with the requisition, approved search filters, and do-not-contact rules. Deduplicate candidate profiles against the ATS before queuing a verified match."
       }
     ],
     "deliverable": "A researched candidate shortlist with documented fit criteria and review status.",
     "photo": "/service-catalog/recruiting-sourcer-virtual-assistant.jpg",
     "alt": "A quiet moment immediately after the task",
-    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules. The review packet contains a keyed profile list with source URLs and duplicate flags. The recruiter can review fit against stated criteria and preserve contact ownership.",
     "start": "Bring the approved position brief, documented criteria and requisition owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -1028,6 +1224,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved position brief, documented criteria and requisition owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a record already assigned to another recruiter, keep the item open. Send the original records and the decision needed to the sourcing lead, then record the resolution in the handoff."
       }
     ]
   },
@@ -1049,12 +1249,16 @@
       {
         "title": "Reporting",
         "description": "onboarding packet completion report by hire, with open items and due dates. Prepare the completed handoff and any unresolved items together. A new-hire packet board showing requested, received and verified items."
+      },
+      {
+        "title": "Run a readiness check before the first day",
+        "description": "Start with the approved start list, orientation schedule, and equipment itinerary. Confirm contact, location, and initial calendar entries and ask each task owner for a status."
       }
     ],
     "deliverable": "A new-hire packet board showing requested, received and verified items.",
     "photo": "/service-catalog/new-hire-onboarding-coordinator-virtual-assistant.jpg",
     "alt": "Someone retrieving an item from its normal storage",
-    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules. The review packet contains a starter itinerary with equipment and account readiness notes. The new hire receives a current plan and the manager retains the unresolved items.",
     "start": "Bring the approved starter checklist, privacy requirements and current status. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -1064,6 +1268,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved starter checklist, privacy requirements and current status. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a new hire starting in a different work location, keep the item open. Send the original records and the decision needed to the hiring coordinator or HR sponsor, then record the resolution in the handoff."
       }
     ]
   },
@@ -1085,12 +1293,16 @@
       {
         "title": "Data Accuracy Checks and Escalation Handling",
         "description": "Prepare the completed handoff and any unresolved items together. An HRIS change worklist with personnel action source, approver and status."
+      },
+      {
+        "title": "Review HRIS changes with an auditable trail",
+        "description": "Start with the authorized HRIS export, data dictionary, and update requests. Check record identity, effective date, and approval before preparing an update batch."
       }
     ],
     "deliverable": "An HRIS change worklist with personnel action source, approver and status.",
     "photo": "/service-catalog/hris-data-maintenance-virtual-assistant.jpg",
     "alt": "A field note or paper worklist being updated",
-    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules. The review packet contains a before-and-after change register and exception queue. Reviewers can trace the proposed value to the approved source.",
     "start": "Bring the authoritative system or original document, access rules and review owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -1100,6 +1312,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the authoritative system or original document, access rules and review owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For two instructions with different effective dates, keep the item open. Send the original records and the decision needed to the HRIS data owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -1121,12 +1337,16 @@
       {
         "title": "Audit-ready training record preparation",
         "description": "Prepare the completed handoff and any unresolved items together. An LMS report with assignment status, completion evidence and exceptions."
+      },
+      {
+        "title": "Reconcile training statuses to completion evidence",
+        "description": "Start with required training assignments, approved due dates, and LMS completion exports. Validate employee IDs and completion timestamps and mark exceptions separately."
       }
     ],
     "deliverable": "An LMS report with assignment status, completion evidence and exceptions.",
     "photo": "/service-catalog/lms-compliance-reporting.jpg",
     "alt": "Preparing the next day’s materials",
-    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules. The review packet contains a reporting pack with overdue, confirmed, and evidence-pending items. The reviewer can trace each confirmed completion to a course and date.",
     "start": "Bring the approved training record, assigned cohort and LMS owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -1136,6 +1356,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved training record, assigned cohort and LMS owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a completion imported against the wrong course version, keep the item open. Send the original records and the decision needed to the learning and compliance owners, then record the resolution in the handoff."
       }
     ]
   },
@@ -1157,12 +1381,16 @@
       {
         "title": "Handoff to ATS/HRIS record",
         "description": "Prepare the completed handoff and any unresolved items together. A secure document intake and completion register with review access controls."
+      },
+      {
+        "title": "Confirm file completeness by hiring stage",
+        "description": "Start with the approved document checklist, secure request templates, and candidate record IDs. Track receipt and freshness without storing copies outside the authorized location."
       }
     ],
     "deliverable": "A secure document intake and completion register with review access controls.",
     "photo": "/service-catalog/candidate-document-collection.jpg",
     "alt": "A brief question between two colleagues",
-    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules.",
+    "owner": "Your authorized HR team keeps hiring, employee relations, pay and policy decisions. Access to candidate and employee information follows your approval and retention rules. The review packet contains a missing-document list and source-linked receipt log. Each status is backed by the authorized file record.",
     "start": "Bring the approved starter checklist, privacy requirements and current status. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -1172,6 +1400,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved starter checklist, privacy requirements and current status. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a mismatched record or a document that is no longer current, keep the item open. Send the original records and the decision needed to the recruiting records owner, then record the resolution in the handoff."
       }
     ]
   }

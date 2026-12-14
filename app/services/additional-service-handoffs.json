@@ -1,0 +1,72 @@
+{
+  "candidate-sourcing": {
+    "heading": "Track why a lead matches the search",
+    "setup": "Start with the role brief, approved sourcing channels, and objective search criteria. Record the source and role-related evidence for every profile before sending a shortlist.",
+    "review": "The review packet contains a sourced list with evidence and verification status. The recruiter can see the difference between an observed match and a detail still to verify.",
+    "question": "When should an open item go back for review?",
+    "answer": "For a profile with unclear location or current availability, keep the item open. Send the original records and the decision needed to the recruiter, then record the resolution in the handoff."
+  },
+  "customer-support": {
+    "heading": "Keep recruiting and support requests separate",
+    "setup": "Start with the service desk queue, response templates, and approved routing rules. Label customer requests by topic and capture the last response before sending a handoff.",
+    "review": "The review packet contains a prioritized ticket queue with response references. The receiving team can continue without asking for the same details again.",
+    "question": "When should an open item go back for review?",
+    "answer": "For a complaint involving billing or employee information, keep the item open. Send the original records and the decision needed to the designated customer support lead, then record the resolution in the handoff."
+  },
+  "interview-coordination": {
+    "heading": "Confirm the panel and candidate logistics together",
+    "setup": "Start with panel availability, time zone, candidate contact preference, and interview format. Send approved calendar information with the right links and document confirmed attendance.",
+    "review": "The review packet contains a confirmed interview schedule and scheduling exception log. A candidate and the panel have the same confirmed time and format.",
+    "question": "When should an open item go back for review?",
+    "answer": "For an interviewer withdrawing after the candidate confirms, keep the item open. Send the original records and the decision needed to the recruiter or interview owner, then record the resolution in the handoff."
+  },
+  "admin-support": {
+    "heading": "Keep each administrative request in its lane",
+    "setup": "Start with the intake inbox, filing rules, and authorization directory. Group requests by owner and store the source material beside the prepared output.",
+    "review": "The review packet contains an annotated task register and handoff package. The receiver can locate referenced records and see any missing approvals at a glance.",
+    "question": "When should an open item go back for review?",
+    "answer": "For a request requiring payroll or personnel access, keep the item open. Send the original records and the decision needed to the assigned operations reviewer, then record the resolution in the handoff."
+  },
+  "benefits-administration-support": {
+    "heading": "Trace benefits questions to the current plan",
+    "setup": "Start with plan documents, employee inquiry details, and carrier contact paths. Log routine questions with the controlling document date and mark requests awaiting provider confirmation.",
+    "review": "The review packet contains an inquiry register with plan sources and next actions. The employee receives the reviewed information through the approved channel.",
+    "question": "When should an open item go back for review?",
+    "answer": "For a dependent or enrollment status discrepancy, keep the item open. Send the original records and the decision needed to the authorized benefits administrator, then record the resolution in the handoff."
+  },
+  "hr-help-desk-support": {
+    "heading": "Build an escalation path around the ticket",
+    "setup": "Start with approved policy references, ticket categories, and the ownership roster. Match the employee's request to the current reference and route confidential exceptions through the approved channel.",
+    "review": "The review packet contains a ticket history with source version and status. The next owner can see what the employee asked and which answer has already been given.",
+    "question": "When should an open item go back for review?",
+    "answer": "For a case the playbook does not cover, keep the item open. Send the original records and the decision needed to the responsible HR specialist, then record the resolution in the handoff."
+  },
+  "offboarding-coordination": {
+    "heading": "Follow the exit checklist to each receiving owner",
+    "setup": "Start with the final employment date, equipment roster, and handover plan. Track the status of property, access, and document tasks using separate assigned owners.",
+    "review": "The review packet contains a dated exit checklist with unresolved handoffs. Each item identifies its source, accountable owner, and approved completion record.",
+    "question": "When should an open item go back for review?",
+    "answer": "For a changed exit date or an item without a return record, keep the item open. Send the original records and the decision needed to the offboarding lead, then record the resolution in the handoff."
+  },
+  "performance-review-administration": {
+    "heading": "Run a controlled review schedule",
+    "setup": "Start with the review cycle dates, approved form, and reviewer assignments. Track manager submissions separately from employee acknowledgments and route incomplete forms for correction.",
+    "review": "The review packet contains a review progress register with completion evidence and exceptions. The review owner can see outstanding steps without exposing confidential evaluation content.",
+    "question": "When should an open item go back for review?",
+    "answer": "For a personnel change that leaves a review without an owner, keep the item open. Send the original records and the decision needed to the HR review coordinator, then record the resolution in the handoff."
+  },
+  "payroll-preparation-support": {
+    "heading": "Tie payroll previews to approved change records",
+    "setup": "Start with time and attendance totals, roster changes, and the current payroll checklist. Reconcile employee and period totals against the approved source before submitting the preview.",
+    "review": "The review packet contains a payroll preview, change list, and sign-off queue. The reviewer can reproduce totals and identify every item still on hold.",
+    "question": "When should an open item go back for review?",
+    "answer": "For a late pay-rate or deduction change, keep the item open. Send the original records and the decision needed to the authorized payroll approver, then record the resolution in the handoff."
+  },
+  "reporting-and-qa": {
+    "heading": "Make reports consistent with sampled records",
+    "setup": "Start with the agreed measures, reporting period, and QA sampling guidance. Reconcile dashboard totals to the source export and attach examples of unresolved discrepancies.",
+    "review": "The review packet contains a versioned report and sample evidence packet. The report can be reproduced using the recorded period and definitions.",
+    "question": "When should an open item go back for review?",
+    "answer": "For an unexplained mismatch between status and count, keep the item open. Send the original records and the decision needed to the HR reporting lead, then record the resolution in the handoff."
+  }
+}
