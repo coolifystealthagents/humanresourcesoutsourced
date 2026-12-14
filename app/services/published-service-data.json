@@ -75,9 +75,13 @@
     "title": "Candidate Screening Administration",
     "group": "hiring",
     "existing": false,
-    "example": "A résumé lists two positions under the same dates. The assistant records the discrepancy for recruiter review and leaves eligibility decisions with the hiring team.",
+    "example": "A résumé lists two positions under the same dates. The assistant records the discrepancy for recruiter review and leaves eligibility decisions with the hiring team. A candidate's résumé omits an item discussed in the intake call. Enter the source and wording separately, indicate what still needs confirmation, and route the record to the recruiter before changing its status. Keep the notes tied to the approved role criteria.",
     "intro": "This workflow starts with the approved position brief, documented criteria and requisition owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Define what reviewers need to see",
+        "description": "Collect the approved role description, job-related screening criteria, and the ATS status labels. Agree how to record missing information, disputed answers, or a request for an accommodation in the authorized workflow."
+      },
       {
         "title": "Screening criteria setup",
         "description": "Confirm the approved position brief, documented criteria and requisition owner before starting. Record gaps in the worklist with a named reviewer."
@@ -104,6 +108,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved position brief, documented criteria and requisition owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "What does the hiring team receive?",
+        "answer": "A concise summary tied to the approved criteria, supporting references, and the questions left open for the recruiter. Employment decisions stay with the authorized hiring team."
       }
     ]
   },
@@ -327,9 +335,13 @@
     "title": "Background and Reference Check Coordination",
     "group": "hiring",
     "existing": false,
-    "example": "A reference can confirm dates but has no authority to discuss performance. The team logs the answer and routes follow-up under the approved process.",
+    "example": "A reference can confirm dates but has no authority to discuss performance. The team logs the answer and routes follow-up under the approved process. When a reference responds after a vendor check status changes, keep the two records separate and note which item is pending review. Route the packet through the designated HR channel with dates, provider reference, and any outstanding action.",
     "intro": "This workflow starts with the approved position brief, documented criteria and requisition owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Track authorizations and requests in a restricted queue",
+        "description": "Start with the client's approved provider, check types assigned by role, authorized access list, and candidate communication templates. HR confirms the required process and who reviews returned results."
+      },
       {
         "title": "Background check scope",
         "description": "Confirm the approved position brief, documented criteria and requisition owner before starting. Record gaps in the worklist with a named reviewer."
@@ -356,6 +368,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved position brief, documented criteria and requisition owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "How do coordinators handle a discrepancy?",
+        "answer": "Record that follow-up is pending, preserve the provider reference, and route it to the authorized reviewer. HR owns the interpretation and any employment decision."
       }
     ]
   },
@@ -795,9 +811,13 @@
     "title": "Virtual Assistant Staffing and Matching",
     "group": "onboarding",
     "existing": false,
-    "example": "A team requests an assistant for both scheduling and confidential personnel work. The reviewer confirms access and scope separately before opening either queue.",
+    "example": "A team requests an assistant for both scheduling and confidential personnel work. The reviewer confirms access and scope separately before opening either queue. A team asks one assistant to handle interview scheduling and internal purchase requests. Define the workflow and expected deliverable for each queue, separate their permissions, and assign a named reviewer for exceptions before the assistant receives work.",
     "intro": "This workflow starts with the approved starter checklist, privacy requirements and current status. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Scope a role by its recurring deliverables",
+        "description": "Collect a small set of repeated requests, the tools and access each requires, and the manager who reviews the output. Confirm working hours and the escalation route for incomplete or restricted requests."
+      },
       {
         "title": "Assistant sourcing and vetting",
         "description": "Confirm the approved starter checklist, privacy requirements and current status before starting. Record gaps in the worklist with a named reviewer."
@@ -824,6 +844,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved starter checklist, privacy requirements and current status. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "What should be ready for onboarding?",
+        "answer": "A role brief with scoped tasks, approved systems, a sample output, common exceptions, and the manager responsible for feedback and access."
       }
     ]
   },
