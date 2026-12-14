@@ -18,7 +18,34 @@
     "setup": "Start with panel availability, time zone, candidate contact preference, and interview format. Send approved calendar information with the right links and document confirmed attendance.",
     "review": "The review packet contains a confirmed interview schedule and scheduling exception log. A candidate and the panel have the same confirmed time and format.",
     "question": "When should an open item go back for review?",
-    "answer": "For an interviewer withdrawing after the candidate confirms, keep the item open. Send the original records and the decision needed to the recruiter or interview owner, then record the resolution in the handoff."
+    "answer": "For an interviewer withdrawing after the candidate confirms, keep the item open. Send the original records and the decision needed to the recruiter or interview owner, then record the resolution in the handoff.",
+    "detail": {
+      "steps": [
+        {
+          "title": "Establish the interview requirements",
+          "description": "Use the approved requisition and hiring plan to confirm the round, required interviewers, expected duration, and format. Check the candidate's stated time zone and scheduling preference. Record who can approve an alternate interviewer and which instructions should be sent with the invitation."
+        },
+        {
+          "title": "Confirm both calendars from the same source",
+          "description": "Hold proposed times internally until the required availability is known. When both sides agree, create one invitation with the confirmed time zone, meeting link or site access instructions, and scheduling contact. Compare the recipient list against the hiring team's instructions to keep internal notes out of the external invite."
+        },
+        {
+          "title": "Close the scheduling loop after any change",
+          "description": "Update the original invite and the ATS scheduling record together. Remove superseded holds and check that the candidate and panel received the revised logistics. Mark unanswered changes as pending and give the recruiter a dated follow-up before the interview window passes."
+        }
+      ],
+      "example": "A panelist becomes unavailable after a candidate confirms. The coordinator checks the rules for approved replacements and contacts the recruiter with the options. If the recruiter chooses a replacement, the candidate keeps the original time and receives an updated invitation. If the interview must move, the coordinator obtains a new confirmation and records the earlier invite as superseded.",
+      "questions": [
+        {
+          "question": "What information reaches the recruiter after an interview is scheduled?",
+          "answer": "Provide the requisition and candidate reference, confirmed time and time zone, panel, interview format, and any open logistical question. Keep evaluation notes and hiring decisions within the recruiter-led process."
+        },
+        {
+          "question": "Who handles requests for changes to the interview format?",
+          "answer": "The scheduling team records the request and routes it through the designated recruiter or HR process. The approved owner decides and communicates any required changes."
+        }
+      ]
+    }
   },
   "admin-support": {
     "heading": "Keep each administrative request in its lane",
