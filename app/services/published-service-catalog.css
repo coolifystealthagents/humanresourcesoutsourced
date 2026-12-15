@@ -53,3 +53,53 @@
   .sp-category ul { grid-template-columns: minmax(0, 1fr); }
   .sp-category { display: block; }
 }
+
+.hro-published-service .service-hero h1 {
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+
+.hro-service-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .55rem 1.4rem;
+  justify-content: center;
+  padding-block: .85rem;
+  border-block: 1px solid currentColor;
+}
+
+.hro-service-jump a {
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}
+
+.hro-service-guide [id],
+.hro-published-service #service-brief {
+  scroll-margin-top: 7.5rem;
+}
+
+.hro-service-guide .service-flow.hro-workflow {
+  list-style: none;
+  padding-inline: 0;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.hro-workflow li,
+.hro-workflow article {
+  min-width: 0;
+}
+
+.hro-workflow article {
+  height: 100%;
+}
+
+.hro-published-service .hro-service-guide .service-related > div {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 680px) {
+  .hro-service-guide .service-flow.hro-workflow,
+  .hro-published-service .hro-service-guide .service-related > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

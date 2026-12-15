@@ -33,7 +33,7 @@ export async function generateMetadata({ params }: Params) {
 }
 
 export default async function Service({ params }: Params) {
-  const { slug } = await params; const brief = serviceBriefs[slug]; if (brief && !brief.existing) return <><Header/><main id="main-content" tabIndex={-1}><NewPublishedService service={brief} /></main><Footer/></>;
+  const { slug } = await params; const brief = serviceBriefs[slug]; if (brief && !brief.existing) return <><Header/><main className="renew-detail hro-published-service" id="main-content" tabIndex={-1}><NewPublishedService service={brief} /></main><Footer/></>;
   const service = allServices.find((item) => item.slug === slug);
   if (!service) notFound();
   const serviceHero = servicePhotography[service.slug];

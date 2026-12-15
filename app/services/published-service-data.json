@@ -129,7 +129,26 @@
         "question": "What does the hiring team receive?",
         "answer": "A concise summary tied to the approved criteria, supporting references, and the questions left open for the recruiter. Employment decisions stay with the authorized hiring team."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For recruiting teams that have written screening procedures and a recruiter responsible for advancement decisions. Start with a single requisition so the recruiting owner can review how administrative checks and exceptions are recorded.",
+      "inputs": [
+        "Approved requisition and screening checklist",
+        "ATS access rules and recruiter escalation contact"
+      ],
+      "quality": [
+        "Check that the candidate record and requisition identifiers agree across documents.",
+        "Leave unresolved items for recruiter review and preserve the supplied information without drawing eligibility conclusions."
+      ],
+      "scenario": {
+        "title": "Two application records disagree about a start date",
+        "description": "Record the stated dates with links to their respective sources. Ask the recruiter whether clarification is needed, and leave the outcome pending. The handoff shows what the candidate supplied and which decision belongs to the recruiting owner."
+      },
+      "related": [
+        "candidate-document-collection",
+        "interview-coordination"
+      ]
+    }
   },
   "employee-onboarding-documentation-audit": {
     "title": "New Employee Onboarding Documentation Review",
@@ -173,7 +192,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a form missing a signature or filed under the wrong employee, keep the item open. Send the original records and the decision needed to the onboarding records owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For onboarding leads reviewing required records across new-hire packets with different start dates. Pilot one group with a clear checklist and a named reviewer responsible for approving any exceptions.",
+      "inputs": [
+        "Current onboarding checklist by role or group",
+        "Restricted document locations and verification ownership"
+      ],
+      "quality": [
+        "Match the correct hire identifier and packet version before marking an item reviewed.",
+        "Track missing, unreadable, and pending-approval records using distinct statuses."
+      ],
+      "scenario": {
+        "title": "A role changes after the packet was issued",
+        "description": "Compare the original and current approved checklist, mark the affected requirements, and send the difference to HR for review. Keep verified items visible separately from items that need a revised record or further approval."
+      },
+      "related": [
+        "new-hire-onboarding-coordinator-virtual-assistant",
+        "candidate-document-collection"
+      ]
+    }
   },
   "hris-document-preparation": {
     "title": "HRIS Document Organization & Upload Preparation",
@@ -217,7 +255,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a document field conflict that changes the intended record, keep the item open. Send the original records and the decision needed to the HRIS reviewer, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For HR information-system teams preparing approved documents for consistent filing and controlled access. Start with a known document type and a small sample that can be checked against one upload and naming procedure.",
+      "inputs": [
+        "Document naming rules, approved categories, and upload permissions",
+        "Required fields and authoritative employee record IDs"
+      ],
+      "quality": [
+        "Confirm the document category, employee identifier, and approved version before staging files.",
+        "Refer duplicate or sensitive files to the document owner when the intended placement is unclear."
+      ],
+      "scenario": {
+        "title": "Two PDFs share a filename but have different revision dates",
+        "description": "Compare the effective date and employee record before renaming the files. Flag any uncertainty about the issued version for the HR owner. Once confirmed, stage only the approved copy and preserve the reference to the older document."
+      },
+      "related": [
+        "hris-data-maintenance-virtual-assistant",
+        "compliance-document-management"
+      ]
+    }
   },
   "learning-administration": {
     "title": "LMS Administrator Virtual Assistant Hire",
@@ -305,7 +362,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a start date change while approvals are still pending, keep the item open. Send the original records and the decision needed to the authorized HR or hiring owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For recruiting and HR teams that need a clean handoff from approved offer activity into onboarding. Start where the recruiter can define the authorized document, recorded decision, and start-date communication route.",
+      "inputs": [
+        "Approved offer template and release instructions",
+        "Recruiter, onboarding owner, and dependency tracker"
+      ],
+      "quality": [
+        "Check which version was approved and where acceptance status is recorded.",
+        "Keep start-date changes and offer conditions visible for authorized review."
+      ],
+      "scenario": {
+        "title": "A start date changes after the recruiter approves the offer packet",
+        "description": "Record the existing approval and flag which onboarding tasks depend on the original date. Ask the recruiter to approve any replacement document before sending the new date to onboarding owners. Track acknowledgments in the handoff."
+      },
+      "related": [
+        "new-hire-onboarding-coordinator-virtual-assistant",
+        "interview-coordination"
+      ]
+    }
   },
   "hr-operations-audit": {
     "title": "HR Operations and Process Audit",
@@ -349,7 +425,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a recurring exception with no named owner, keep the item open. Send the original records and the decision needed to the process sponsor, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For teams reviewing whether stated HR procedures match the work recorded in their systems. A pilot fits one recurring workflow with a representative sample, a current procedure, and a process owner who can approve corrective actions.",
+      "inputs": [
+        "Approved procedure and access to a representative sample",
+        "Named process reviewer and evidence rules"
+      ],
+      "quality": [
+        "Link each finding to the applicable procedure and dated evidence.",
+        "Distinguish an incomplete record from a process change awaiting owner confirmation."
+      ],
+      "scenario": {
+        "title": "The written process and actual queue use different completion states",
+        "description": "Document what the procedure says and show the statuses in sampled records. The process owner can confirm whether the training, system setup, or written instruction needs attention. Keep any proposed correction assigned through the next review."
+      },
+      "related": [
+        "hr-quality-assurance-audit-services",
+        "operations-support"
+      ]
+    }
   },
   "dedicated-recruiter-extension-of-team": {
     "title": "Dedicated Recruiter as Extension of Your Team",
@@ -393,7 +488,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For two teams contacting the same candidate, keep the item open. Send the original records and the decision needed to the internal recruiting lead, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For recruiting teams with an established process that need support on named requisitions and reliable handoffs. Begin where a recruiter can provide approved role briefs and owns communication and hiring decisions.",
+      "inputs": [
+        "Prioritized requisitions, approved outreach guidance, and ATS roles",
+        "Pipeline stage definitions and reviewer availability"
+      ],
+      "quality": [
+        "Review the role, candidate record, and current stage before passing any update onward.",
+        "Escalate changes to recruiting criteria or offer authority rather than assuming the initial brief still applies."
+      ],
+      "scenario": {
+        "title": "Two requisitions share a title but have different work arrangements",
+        "description": "Separate them by requisition ID and confirm the approved candidate communication for each. Flag any candidate record that could belong to either queue and have the internal recruiter confirm how it should be routed."
+      },
+      "related": [
+        "sourcing-process-outsourcing",
+        "recruitment-reporting"
+      ]
+    }
   },
   "background-and-reference-checks": {
     "title": "Background and Reference Check Coordination",
@@ -437,7 +551,26 @@
         "question": "How do coordinators handle a discrepancy?",
         "answer": "Record that follow-up is pending, preserve the provider reference, and route it to the authorized reviewer. HR owns the interpretation and any employment decision."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For recruiting teams coordinating authorized verification steps with an approved provider or reference process. Begin only after the recruiting owner confirms which administrative records the coordinator may see and who handles sensitive results.",
+      "inputs": [
+        "Approved authorization and provider or reference procedure",
+        "Restricted status tracker and named result reviewers"
+      ],
+      "quality": [
+        "Verify that authorization and provider references match the request before updating status.",
+        "Share only approved status information and route report contents or decisions to authorized reviewers."
+      ],
+      "scenario": {
+        "title": "A provider marks a verification step incomplete",
+        "description": "Record the status and reference number without copying sensitive report contents. Ask the authorized reviewer what follow-up is permitted and assign the approved checkpoint. Keep candidate eligibility and result interpretation with the responsible hiring owner."
+      },
+      "related": [
+        "candidate-document-collection",
+        "offer-and-onboarding-support"
+      ]
+    }
   },
   "onboarding-coordination": {
     "title": "Outsourced New Hire Onboarding Coordination",
@@ -525,7 +658,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a gap that could arise from an ambiguous control, keep the item open. Send the original records and the decision needed to the HR quality lead, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For small HR operations teams that need documented checks of recurring records or administrative work. Start with cases drawn from a defined period and confirm which quality standard applies before evaluating a sample.",
+      "inputs": [
+        "Approved checklist or quality standard",
+        "Representative sample and named decision owner"
+      ],
+      "quality": [
+        "Identify the reviewed record and applicable guidance before logging a finding.",
+        "Check that corrective actions have an owner and a follow-up sample or checkpoint."
+      ],
+      "scenario": {
+        "title": "A sample shows that several cases lack closeout evidence",
+        "description": "Separate cases with missing documents from cases where the review was never recorded. Present the examples to the HR owner, who decides how to correct the source record and whether the checklist needs clarification."
+      },
+      "related": [
+        "hr-operations-audit",
+        "compliance-document-management"
+      ]
+    }
   },
   "compliance-document-management": {
     "title": "HR Compliance Document Management",
@@ -569,7 +721,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a statement that references a superseded version, keep the item open. Send the original records and the decision needed to the compliance records owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For HR teams maintaining controlled indexes of policies, acknowledgments, or review records. Start with one document family where current versions, release permissions, and authorized review roles can be established.",
+      "inputs": [
+        "Document inventory, retention instructions, and access rules",
+        "Approved policy versions and review calendar"
+      ],
+      "quality": [
+        "Match document versions to their effective dates before marking files current.",
+        "Distinguish a review reminder from an approval or a completed compliance action."
+      ],
+      "scenario": {
+        "title": "Two offices post different versions of an acknowledgment",
+        "description": "Record the version and source for each location and ask the policy owner which should be current. Stage the approved update in the assigned location and retain the prior version under established instructions."
+      },
+      "related": [
+        "hr-policy-development-support",
+        "hris-document-preparation"
+      ]
+    }
   },
   "recruitment-reporting": {
     "title": "Recruitment Metrics Tracking and Reporting",
@@ -613,7 +784,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For an unexpected change in counts caused by a stage redefinition, keep the item open. Send the original records and the decision needed to the talent operations owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For recruiting leads who need reports comparable across periods or teams. Start with a small set of definitions and agreed source fields to check how stage changes, withdrawn applications, and reopened roles appear.",
+      "inputs": [
+        "Approved reporting definitions and reporting windows",
+        "ATS extracts, requisition identifiers, and review owner"
+      ],
+      "quality": [
+        "Reconcile distinct candidate and requisition counts against the named source.",
+        "Record any incomplete periods or definition changes before sharing comparisons."
+      ],
+      "scenario": {
+        "title": "A requisition reopens the day after month-end",
+        "description": "Keep the prior report tied to its cutoff. Show the reopened requisition in the next period using the agreed reporting rule and let the recruiting owner approve any restatement. Keep both versions if a correction is issued."
+      },
+      "related": [
+        "full-cycle-rpo",
+        "msp-vms-recruitment-support"
+      ]
+    }
   },
   "cv-sourcing": {
     "title": "CV Sourcing and Resume Database Search Support",
@@ -657,7 +847,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a role criterion absent from a résumé, keep the item open. Send the original records and the decision needed to the recruiter, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For recruiters who have approved databases and a written search brief. Pilot one role and use reviewer feedback to distinguish relevant records from profiles that need additional context or are outside the agreed search.",
+      "inputs": [
+        "Approved source access and documented search criteria",
+        "Requisition references and reviewer instructions"
+      ],
+      "quality": [
+        "Record the source and date for each CV placed in the review list.",
+        "Flag possible duplicates and missing information without inventing qualifications."
+      ],
+      "scenario": {
+        "title": "A database returns two versions of a CV",
+        "description": "Keep the source and dates for both records. Add a note on the difference to the recruiter’s review list and avoid combining statements from separate versions. The recruiter decides which source to confirm before any outreach."
+      },
+      "related": [
+        "recruiting-sourcer-virtual-assistant",
+        "candidate-sourcing"
+      ]
+    }
   },
   "sourcing-process-outsourcing": {
     "title": "Sourcing Process Outsourcing (SPO) for Recruitment Firms",
@@ -701,7 +910,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For criteria that are too broad to produce consistent matches, keep the item open. Send the original records and the decision needed to the internal talent lead, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For recruiting firms managing sourcing queues across several assignments or clients. Start with a defined requisition group and confirm which sources, ownership rules, and handoff requirements apply to each account.",
+      "inputs": [
+        "Active requisition list and client-specific research rules",
+        "Approved sources and intake owner for each queue"
+      ],
+      "quality": [
+        "Check ownership and requisition status before routing a researched profile.",
+        "Show rejected or held items separately from recruiter-accepted handoffs."
+      ],
+      "scenario": {
+        "title": "A client pauses a role mid-sourcing cycle",
+        "description": "Record the hold date and separate in-progress research from submissions already accepted. Ask the account recruiter which activity can be paused or reassigned under client rules. Carry the search record forward for the authorized next step."
+      },
+      "related": [
+        "cv-sourcing",
+        "selective-rpo"
+      ]
+    }
   },
   "msp-vms-recruitment-support": {
     "title": "ATS and MSP-VMS Platform Sourcing Support",
@@ -745,7 +973,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a candidate already submitted through another supplier, keep the item open. Send the original records and the decision needed to the designated MSP program lead, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For recruiting teams working across an internal ATS and an approved vendor management platform. Start with one program where the company can document required fields, system ownership, and how status changes are reconciled.",
+      "inputs": [
+        "Program-specific platform instructions and approved access",
+        "Requisition identifiers, submission fields, and reviewer contacts"
+      ],
+      "quality": [
+        "Compare program IDs and accepted submission fields across both systems.",
+        "Track rejected or incomplete submissions by source and owner before retrying."
+      ],
+      "scenario": {
+        "title": "The ATS shows a submission but the vendor portal rejected a field",
+        "description": "Reconcile the timestamps and note the failed field against the platform instructions. Send the correction to the authorized reviewer. Mark the submission accepted only when the receiving portal confirms it."
+      },
+      "related": [
+        "recruitment-reporting",
+        "sourcing-process-outsourcing"
+      ]
+    }
   },
   "full-cycle-rpo": {
     "title": "Full-Cycle Recruitment Process Outsourcing",
@@ -789,7 +1036,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a role specification changing after interviews begin, keep the item open. Send the original records and the decision needed to the hiring lead, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For employers coordinating recruiting administration across several stages with designated hiring decision owners. Start with approved stage definitions and identify where the internal team must review a record before the next stage begins.",
+      "inputs": [
+        "Approved hiring stages, authority map, and recruiting calendar",
+        "Requisition records and documented candidate communication rules"
+      ],
+      "quality": [
+        "Verify every stage change against an authorized instruction and an active requisition.",
+        "Track open decisions separately from scheduled or completed administrative work."
+      ],
+      "scenario": {
+        "title": "A role has applicants in three stages when the hiring manager changes",
+        "description": "Prepare a stage-by-stage summary with pending decisions, interview dates, and the assigned recruiter. Ask the team to confirm the new review owner before changing permissions or stage statuses. Keep candidate decisions with the hiring team."
+      },
+      "related": [
+        "dedicated-recruiter-extension-of-team",
+        "offer-and-onboarding-support"
+      ]
+    }
   },
   "project-based-rpo": {
     "title": "Project RPO for Defined Hiring Initiatives",
@@ -833,7 +1099,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a request that adds a role or changes the project deadline, keep the item open. Send the original records and the decision needed to the project hiring sponsor, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For defined hiring initiatives with a known start window, role list, and decision schedule. Start by documenting the first milestone and what the recruiting owner needs to accept the project handoff.",
+      "inputs": [
+        "Approved role list, project window, and review cadence",
+        "Named owners for requisitions, scope decisions, and closure"
+      ],
+      "quality": [
+        "Track scope changes and mark the approved project version before adding work.",
+        "Reconcile still-active candidates with open requisitions at the project handover."
+      ],
+      "scenario": {
+        "title": "A project reaches its end date while panels are still reviewing candidates",
+        "description": "Create a dated list of active cases, promised next updates, and hiring decisions in progress. Confirm which internal recruiter inherits each case and which project records stay archived. Close the administrative tracker after the new owner acknowledges the handoff."
+      },
+      "related": [
+        "full-cycle-rpo",
+        "selective-rpo"
+      ]
+    }
   },
   "selective-rpo": {
     "title": "Selective RPO for Specific Roles or Functions",
@@ -877,7 +1162,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a request to extend the team's scope to another stage, keep the item open. Send the original records and the decision needed to the internal recruiting sponsor, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For teams delegating specific recruiting stages while handling the remaining work internally. Begin with a boundary map that identifies what enters the selected stage, what is produced, and who accepts its output.",
+      "inputs": [
+        "Selected stages and approved intake and exit criteria",
+        "Internal recruiter and downstream handoff contacts"
+      ],
+      "quality": [
+        "Check that work stays within the approved requisition and stage coverage.",
+        "Record unresolved items with the owner who will take them after the selected stage ends."
+      ],
+      "scenario": {
+        "title": "An external interview queue receives a request to change screening rules",
+        "description": "Record the request and send it to the internal recruiting owner. Continue only work covered by the approved stage rules. Update the handoff instructions after the owner confirms the scope change."
+      },
+      "related": [
+        "interview-coordination",
+        "sourcing-process-outsourcing"
+      ]
+    }
   },
   "manager-coaching-hr": {
     "title": "Administrative Support for HR Managers",
@@ -921,7 +1225,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a concern that requires formal HR review, keep the item open. Send the original records and the decision needed to the responsible HR partner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For HR leads supporting managers with repeat questions, scheduling, and documented follow-up. The administrative role tracks requests, approved resources, and next steps while the HR lead handles advice and decisions.",
+      "inputs": [
+        "Approved manager resources and escalation contacts",
+        "Restricted location for sensitive notes and meeting follow-up"
+      ],
+      "quality": [
+        "Share only the information approved for the manager-facing summary.",
+        "Mark employee-specific questions for authorized HR review rather than recording a generalized answer."
+      ],
+      "scenario": {
+        "title": "Two managers request guidance about the same internal form",
+        "description": "Collect the process questions and link to the approved reference. Send any employee-specific context to HR through the restricted route. Track which questions were answered and where a procedure owner still needs to respond."
+      },
+      "related": [
+        "hr-questions-support",
+        "operations-support"
+      ]
+    }
   },
   "hr-questions-support": {
     "title": "Employee and Leader HR Question Support",
@@ -965,7 +1288,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For conflicting or outdated policy language, keep the item open. Send the original records and the decision needed to the assigned HR partner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For HR teams with a steady inquiry queue, a maintained knowledge base, and designated reviewers for sensitive questions. Start with routine request types that have current, approved replies.",
+      "inputs": [
+        "Approved question categories and published internal guidance",
+        "Inquiry permissions, contact route, and reviewer roles"
+      ],
+      "quality": [
+        "Confirm the version of the reference used for an approved answer.",
+        "Track sensitive or individualized requests in the authorized system and restrict access to those records."
+      ],
+      "scenario": {
+        "title": "An employee asks a general policy question and includes personal details",
+        "description": "Use the approved procedure to route the private details to HR. Record the question category and handoff status without reproducing the sensitive context in a shared log. Give the authorized reviewer the reference needed to respond."
+      },
+      "related": [
+        "hr-communication-management",
+        "manager-coaching-hr"
+      ]
+    }
   },
   "virtual-assistant-staffing": {
     "title": "Virtual Assistant Staffing and Matching",
@@ -1009,7 +1351,26 @@
         "question": "What should be ready for onboarding?",
         "answer": "A role brief with scoped tasks, approved systems, a sample output, common exceptions, and the manager responsible for feedback and access."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For operations or HR teams defining repeatable assistant tasks with clear outcomes. Start by choosing a few queues with accepted examples and deciding who can approve changes to access, priorities, or the role itself.",
+      "inputs": [
+        "Role brief, sample tasks, and approved working hours",
+        "Access boundaries, reviewer, and escalation process"
+      ],
+      "quality": [
+        "Confirm each first-week task against a defined example of an acceptable output.",
+        "Revisit the role brief with the owner when new requests repeatedly fall outside it."
+      ],
+      "scenario": {
+        "title": "A new assistant receives administrative and recruiting requests from different teams",
+        "description": "List both queues and check which tasks belong in the agreed role. Ask the accountable owner to establish priority and approval boundaries. Keep work outside the role pending until responsibilities and access are confirmed."
+      },
+      "related": [
+        "operations-support",
+        "new-hire-onboarding-coordinator-virtual-assistant"
+      ]
+    }
   },
   "hr-offboarding-access-control": {
     "title": "Staff Departure Access Control for HR Files",
@@ -1053,7 +1414,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For an account or service owned by a departing employee, keep the item open. Send the original records and the decision needed to the HR and IT owners designated for offboarding, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For HR operations teams tracking confirmed departures and authorized access-removal tasks. Start with a documented departure trigger, restricted worklist, and separate owners for access actions and retained employee records.",
+      "inputs": [
+        "Approved departure record and access owner assignments",
+        "Removal confirmation and approved records-retention instructions"
+      ],
+      "quality": [
+        "Match the departure and account identifiers before routing removal tasks.",
+        "Keep evidence of authorized confirmations and open dependencies visible without sharing private departure details."
+      ],
+      "scenario": {
+        "title": "A departed employee had access to two HR systems",
+        "description": "Send the confirmed removal tasks to the appropriate system owners and track acknowledgments separately. Retain only the evidence permitted under the HR records procedure. Leave the worklist open until the last responsible owner confirms the disposition."
+      },
+      "related": [
+        "hris-document-preparation",
+        "hris-data-maintenance-virtual-assistant"
+      ]
+    }
   },
   "hr-policy-development-support": {
     "title": "Outsourced HR Policy and Procedure Development Support",
@@ -1097,7 +1477,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a change involving a legal or employment decision, keep the item open. Send the original records and the decision needed to the authorized HR and legal reviewers, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For teams organizing policy research inputs, drafts, comments, and approval history under an internal owner. Start with one current policy and identify who authorizes wording and subsequent publication.",
+      "inputs": [
+        "Current policy set, approved sources, and subject reviewer",
+        "Draft version and sign-off procedures"
+      ],
+      "quality": [
+        "Link changes to the source or approved feedback that prompted them.",
+        "Confirm the release version and effective date under the owner's instruction."
+      ],
+      "scenario": {
+        "title": "Two teams suggest different wording for a draft procedure",
+        "description": "Prepare a version comparison and attach both comments to the affected paragraph. The policy owner or appropriate reviewer selects the wording and decides whether further review is required. Record the approved version before any distribution."
+      },
+      "related": [
+        "compliance-document-management",
+        "hr-communication-management"
+      ]
+    }
   },
   "payroll-data-entry-virtual-assistant": {
     "title": "Payroll Data Entry & Timesheet Reconciliation Support",
@@ -1141,7 +1540,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a missing authorization or duplicate time line, keep the item open. Send the original records and the decision needed to the payroll reviewer, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For payroll teams with approved timesheet sources and a named release owner. Start with one sample pay group or period to confirm how missing approvals and disputed hours appear in the exception file.",
+      "inputs": [
+        "Approved timesheet export and needed record identifiers",
+        "Pay period, cutoff schedule, and exception owners"
+      ],
+      "quality": [
+        "Compare dates and authorized approvals before copying a time record into the input file.",
+        "Keep proposed corrections separate until the payroll owner confirms the record."
+      ],
+      "scenario": {
+        "title": "A supervisor approves an amendment after the timestamp on the export",
+        "description": "Record the original and amended hours with their source approvals and send the difference to the payroll reviewer. The reviewer decides how the approved correction fits the payroll cutoff. Keep the input register tied to the confirmed version."
+      },
+      "related": [
+        "hris-data-maintenance-virtual-assistant",
+        "operations-support"
+      ]
+    }
   },
   "hr-communication-management": {
     "title": "Outsourced HR Communications Management Support",
@@ -1185,7 +1603,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a policy update that affects only certain teams or locations, keep the item open. Send the original records and the decision needed to the HR communications owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For HR teams distributing reviewed notices or recurring updates across groups and channels. Begin with one communication calendar and define who owns the message, audience, effective date, and approved wording.",
+      "inputs": [
+        "Communication calendar and approved audience definitions",
+        "Publishing permissions and reviewer contacts"
+      ],
+      "quality": [
+        "Check planned dates and audience against the approved draft before distribution.",
+        "Record the issued version and flag partial delivery or outdated source links."
+      ],
+      "scenario": {
+        "title": "An internal notice has different effective dates for two employee groups",
+        "description": "Check the authorized text and recipient lists for each group before scheduling. Route the difference to the communications owner if it is not documented. Preserve the distribution record separately for each approved version."
+      },
+      "related": [
+        "hr-policy-development-support",
+        "hr-questions-support"
+      ]
+    }
   },
   "recruiting-sourcer-virtual-assistant": {
     "title": "Recruiting Assistant for Candidate Sourcing",
@@ -1229,7 +1666,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a record already assigned to another recruiter, keep the item open. Send the original records and the decision needed to the sourcing lead, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For recruiting teams needing documented research and shortlists under an approved role brief. Start with a single assignment and a reviewer who can return clear feedback on sources and what information belongs in a shortlist.",
+      "inputs": [
+        "Approved role brief and recruiting source access",
+        "Shortlist fields, duplicate policy, and recruiter reviewer"
+      ],
+      "quality": [
+        "Check records against evidence and use the agreed status when relevant details are unverified.",
+        "Flag previous submissions so the recruiter can decide whether a new handoff is appropriate."
+      ],
+      "scenario": {
+        "title": "Two searches identify the same person for different roles",
+        "description": "Check the role references and the approved ATS record to document both research paths. Avoid duplicate communications while the recruiter confirms ownership and which role, if any, to advance. Record the recruiter’s decision with the linked requisitions."
+      },
+      "related": [
+        "candidate-sourcing",
+        "cv-sourcing"
+      ]
+    }
   },
   "new-hire-onboarding-coordinator-virtual-assistant": {
     "title": "Virtual Onboarding Coordinator for New Hire Packets",
@@ -1273,7 +1729,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a new hire starting in a different work location, keep the item open. Send the original records and the decision needed to the hiring coordinator or HR sponsor, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For onboarding teams managing recurring new-hire packets and start-date dependencies. Start with a group that has a consistent checklist and an HR owner who can approve exceptions or corrected source records.",
+      "inputs": [
+        "Role-specific checklist, start dates, and owner assignments",
+        "Secure document intake and status rules"
+      ],
+      "quality": [
+        "Distinguish items received from items verified under the onboarding checklist.",
+        "Keep escalation ownership and date visible for anything blocking the scheduled start."
+      ],
+      "scenario": {
+        "title": "An orientation date is set before a required file has been verified",
+        "description": "Keep the orientation schedule and document dependency separate. Route the missing verification to its assigned owner and confirm what can proceed through the approved onboarding workflow. Update the packet board as acknowledgments arrive."
+      },
+      "related": [
+        "employee-onboarding-documentation-audit",
+        "offer-and-onboarding-support"
+      ]
+    }
   },
   "hris-data-maintenance-virtual-assistant": {
     "title": "HRIS Data Maintenance & Personnel Action Support",
@@ -1317,7 +1792,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For two instructions with different effective dates, keep the item open. Send the original records and the decision needed to the HRIS data owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For HR system owners looking to process approved updates with a traceable record of underlying requests. Start with one type of personnel action where the allowed fields and approval source are clearly documented.",
+      "inputs": [
+        "Approved change requests and HRIS field rules",
+        "Named approvers, access roles, and review cadence"
+      ],
+      "quality": [
+        "Compare the source request, employee identifier, and effective date to the staged update.",
+        "Escalate conflicts involving pay, eligibility, or policy instead of choosing a value."
+      ],
+      "scenario": {
+        "title": "Two approved requests propose different effective dates",
+        "description": "Keep both approvals linked to the worklist item and ask the HRIS owner which record governs. Hold the edit while the conflict is unresolved. After confirmation, record the selected source and review the before-and-after state."
+      },
+      "related": [
+        "hris-document-preparation",
+        "payroll-data-entry-virtual-assistant"
+      ]
+    }
   },
   "lms-compliance-reporting": {
     "title": "LMS Completion and Compliance Reporting",
@@ -1361,7 +1855,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a completion imported against the wrong course version, keep the item open. Send the original records and the decision needed to the learning and compliance owners, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For training administrators preparing status reports from approved learning records. Start with a defined assignment window and an owner who can explain exemptions, duplicate enrollments, or course version changes.",
+      "inputs": [
+        "Approved assignment roster and date window",
+        "Course identifiers, evidence rules, and exception reviewers"
+      ],
+      "quality": [
+        "Check enrollment, completion date, and course version before reconciling results.",
+        "Record pending exemptions or disputed completions separately from confirmed statuses."
+      ],
+      "scenario": {
+        "title": "A course is replaced before the reporting cutoff",
+        "description": "Keep completion history tied to its course identifier and record which version the assignment owner recognizes for the period. Route uncertain records with both version references. Apply the confirmed reporting rule only after the learning owner approves it."
+      },
+      "related": [
+        "compliance-document-management",
+        "hr-communication-management"
+      ]
+    }
   },
   "candidate-document-collection": {
     "title": "Secure Applicant & New Hire Document Collection",
@@ -1405,6 +1918,25 @@
         "question": "When should an open item go back for review?",
         "answer": "For a mismatched record or a document that is no longer current, keep the item open. Send the original records and the decision needed to the recruiting records owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For recruiters and onboarding teams managing a restricted document-intake checklist. Begin with approved request templates and identify who verifies each file and authorizes access to it.",
+      "inputs": [
+        "Approved document checklist and secure intake route",
+        "Authorized reviewers and records-handling instructions"
+      ],
+      "quality": [
+        "Track received and reviewed status separately and restrict document content to authorized roles.",
+        "Flag files that cannot be linked to the correct record without forwarding them through unapproved channels."
+      ],
+      "scenario": {
+        "title": "A file arrives outside the approved intake route",
+        "description": "Record the administrative exception without circulating the attachment and ask the authorized owner to confirm handling instructions. Send the approved intake directions to the candidate if authorized. Mark the checklist complete only after the correct submission is verified."
+      },
+      "related": [
+        "employee-onboarding-documentation-audit",
+        "background-and-reference-checks"
+      ]
+    }
   }
 }
