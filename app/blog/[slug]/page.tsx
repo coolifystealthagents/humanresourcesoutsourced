@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { Fragment } from 'react';
 import { notFound } from 'next/navigation';
 import { Header, Footer, CTA, JsonLd } from '../../components';
 import { blogPosts, site } from '../../data';
@@ -6,6 +7,7 @@ import { richArticles } from '../article-data';
 import { generatedArticles } from '../generated-articles';
 import { ArticleTopicVisual } from '../../article-topic-visual';
 import { ActiveTableOfContents } from '../../article-toc';
+import { dec16BlogArticles, type GuideArticle } from '../../dec16-blog';
 
 const allRichArticles = { ...richArticles, ...generatedArticles };
 const metadataTitleOverrides: Record<string, string> = {
@@ -27,15 +29,16 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const post = blogPosts.find((item) => item.slug === slug);
   if (!post) return {};
   const article = allRichArticles[slug];
-  const title = metadataTitleOverrides[slug] ?? article?.title ?? post.title;
-  const description = article?.description ?? post.excerpt;
+  const guide = dec16BlogArticles[slug];
+  const title = metadataTitleOverrides[slug] ?? guide?.title ?? article?.title ?? post.title;
+  const description = guide?.description ?? article?.description ?? post.excerpt;
   const url = `${base}/blog/${slug}`;
-  const image = `${base}${article?.heroImage ?? '/hr-team.jpg'}`;
+  const image = `${base}${guide?.heroImage ?? article?.heroImage ?? '/hr-team.jpg'}`;
   return {
     title,
     description,
     alternates: { canonical: url },
-    openGraph: { title, description, url, siteName: site.brand, type: 'article', publishedTime: article?.published, modifiedTime: article?.updated, images: [{ url: image, alt: `${site.brand} - ${title}` }] },
+    openGraph: { title, description, url, siteName: site.brand, type: 'article', publishedTime: guide?.published ?? article?.published, modifiedTime: guide?.updated ?? article?.updated, images: [{ url: image, alt: `${site.brand} - ${title}` }] },
     twitter: { card: 'summary_large_image', title, description, images: [image] }
   };
 }
@@ -44,6 +47,8 @@ export default async function Post({ params }: Params) {
   const { slug } = await params;
   const post = blogPosts.find((item) => item.slug === slug);
   if (!post) notFound();
+  const guide = dec16BlogArticles[slug];
+  if (guide) return <GuideArticlePage guide={guide} />;
   const article = allRichArticles[slug];
 
   if (!article) {
@@ -207,6 +212,143 @@ export default async function Post({ params }: Params) {
           <ol>{article.sources.map((source) => <li key={source.url}><a href={source.url} rel="noopener noreferrer">{source.name}</a><span>{source.note}</span></li>)}</ol>
         </section>
         </div>
+      </article>
+    </main>
+    <Footer articleMode />
+  </>;
+}
+
+
+const guideBanners = [
+  { eyebrow: 'Build your HR support plan', title: 'Define the work before hiring.', text: 'Share the positions, systems, hours, and approval points your team needs. A staffing specialist can use that context to discuss fit.', label: 'Book a free consultation', href: '/contact-us' },
+  { eyebrow: 'Compare support options', title: 'Need help with payroll, hiring, or policy?', text: 'Pick only the tasks you need. Keep the calls that shape your team in house.', label: 'Review HR support services', href: '/services' },
+  { eyebrow: 'Start small', title: 'Ready to test a small HR handoff?', text: "Share your headcount, main tasks, and top pain points. We'll suggest a simple first step.", label: 'Plan your support', href: '/contact-us' },
+] as const;
+
+function renderInlineGuideText(text: string) {
+  return text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)]+\))/g).map((part, index) => {
+    const match = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    if (match) return <a key={`${match[2]}-${index}`} href={match[2]}>{match[1]}</a>;
+    const bold = part.match(/^\*\*([^*]+)\*\*$/);
+    if (bold) return <strong key={`strong-${index}`}>{bold[1]}</strong>;
+    return part;
+  });
+}
+
+function GuideBanner({ banner }: { banner: typeof guideBanners[number] }) {
+  return <aside className="hr-article-banner owner-sheet-banner" data-owner-banner>
+    <div><p className="eyebrow">{banner.eyebrow}</p><h2>{banner.title}</h2><p>{banner.text}</p></div>
+    <a className="owner-sheet-banner-button" data-banner-cta href={banner.href}>{banner.label}</a>
+  </aside>;
+}
+
+function GuideArticlePage({ guide }: { guide: GuideArticle }) {
+  const url = `${base}/blog/${guide.slug}`;
+  const image = `${base}${guide.heroImage}`;
+  const tocItems = [
+    ...guide.sections.map((section) => ({ id: section.id, label: section.heading })),
+    { id: guide.faq.id, label: guide.faq.heading },
+  ];
+  const articleSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    '@id': `${url}#article`,
+    headline: guide.title,
+    description: guide.description,
+    image,
+    datePublished: guide.published,
+    dateModified: guide.updated,
+    mainEntityOfPage: { '@type': 'WebPage', '@id': url },
+    author: { '@type': 'Organization', name: site.brand, url: base },
+    publisher: { '@type': 'Organization', name: site.brand, url: base },
+    citation: guide.references.items.map((item) => item.url),
+  };
+  const faqSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: guide.faq.items.map((item) => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: { '@type': 'Answer', text: item.paragraphs.join(' ').replace(/\*\*([^*]+)\*\*/g, '$1') },
+    })),
+  };
+  const breadcrumbSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: base },
+      { '@type': 'ListItem', position: 2, name: 'Blog', item: `${base}/blog` },
+      { '@type': 'ListItem', position: 3, name: guide.title, item: url },
+    ],
+  };
+
+  return <>
+    <Header articleMode />
+    <main className="hr-article hr-guide-article owner-split-hero" data-article-revision={guide.revision}>
+      <JsonLd data={articleSchema} />
+      <JsonLd data={faqSchema} />
+      <JsonLd data={breadcrumbSchema} />
+      <header className="hr-article-hero">
+        <div className="container hr-article-hero-grid">
+          <div>
+            <p className="eyebrow">{guide.categoryLabel}</p>
+            <h1>{guide.title}</h1>
+            <p className="lead">{guide.description}</p>
+            <div className="hr-article-meta">
+              <span className="hr-article-date">Published <time dateTime={guide.published}>{formatPublicDate(guide.published)}</time></span>
+              <span>{guide.minutes} minute read</span>
+            </div>
+          </div>
+          <figure className="hr-guide-hero-media">
+            <img src={guide.heroImage} alt={guide.title} width={1200} height={630} loading="eager" />
+          </figure>
+        </div>
+      </header>
+
+      <article className="hr-article-body hr-guide-layout">
+        <div className="owner-article-body" data-article-body>
+          {guide.intro.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+
+          <GuideBanner banner={guideBanners[0]} />
+
+          {guide.sections.map((section, index) => (
+            <Fragment key={section.id}>
+              <section className="hr-guide-section">
+                <h2 id={section.id}>{section.heading}</h2>
+                {section.paragraphs.map((paragraph) => <p key={paragraph}>{renderInlineGuideText(paragraph)}</p>)}
+              </section>
+              {index === 2 ? <GuideBanner banner={guideBanners[1]} /> : null}
+            </Fragment>
+          ))}
+
+          <section className="hr-guide-faq" aria-labelledby={guide.faq.id}>
+            <h2 id={guide.faq.id}>{guide.faq.heading}</h2>
+            {guide.faq.items.map((item) => (
+              <div className="hr-guide-faq-item" key={item.id}>
+                <h3 id={item.id}>{item.question}</h3>
+                {item.paragraphs.map((paragraph) => <p key={paragraph}>{renderInlineGuideText(paragraph)}</p>)}
+              </div>
+            ))}
+          </section>
+
+          <GuideBanner banner={guideBanners[2]} />
+
+          <section className="hr-guide-references" aria-labelledby={guide.references.id}>
+            <h2 id={guide.references.id}>{guide.references.heading}</h2>
+            <ul>
+              {guide.references.items.map((item) => <li key={item.url}><a href={item.url} rel="noopener noreferrer">{item.label}</a></li>)}
+            </ul>
+          </section>
+        </div>
+
+        <aside className="owner-article-sidebar" aria-label="Article sidebar">
+          <ActiveTableOfContents items={tocItems} title="Article contents" />
+          <div className="owner-consult-card">
+            <h2>Plan the handoff</h2>
+            <p>Start with one task and a clear owner. We&apos;ll help you map the handoff and keep control of people decisions.</p>
+            <a className="owner-sidebar-cta" data-sidebar-cta href="/contact-us">Plan your HR support</a>
+          </div>
+        </aside>
       </article>
     </main>
     <Footer articleMode />

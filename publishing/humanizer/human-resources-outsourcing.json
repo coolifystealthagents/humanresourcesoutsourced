@@ -1,0 +1,33 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/human-resources-outsourcing.before.md",
+  "before_sha256": "a1f55abdc3ab8048ac3f1e8085106ecf5eb18c7feaf57c83a637a6606ae0c7b9",
+  "audit_path": "publishing/humanizer/human-resources-outsourcing.audit.md",
+  "final_sha256": "7d7de1cf3c76c0baeda771e1e2fd87755c7636cdd4a86106ae96ed40e765115d",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "human resources outsourcing",
+    "Introduction to human resources outsourcing",
+    "Key benefits for businesses",
+    "Types of HR functions commonly outsourced",
+    "How outsourcing supports business growth",
+    "Considerations before outsourcing HR",
+    "FAQ: What are the risks of HR outsourcing?",
+    "What are the risks of HR outsourcing?",
+    "How do we lower the risks?",
+    "Which tasks should stay in house?",
+    "How do we know if outsourcing works?",
+    "What if the vendor misses a pay date?",
+    "How do we protect staff data?",
+    "Do we still need HR staff in house?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}

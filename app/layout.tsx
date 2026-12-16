@@ -11,6 +11,7 @@ import PageMotion from './PageMotion';
 import type { Metadata } from 'next';
 
 import "./site-chrome-fixes.css";
+import "./dec16-guide.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://humanresourcesoutsourced.com'),

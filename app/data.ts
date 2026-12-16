@@ -15,6 +15,7 @@ import { nov20BlogPosts } from './nov20-blog';
 import { nov22BlogPosts } from './nov22-blog';
 import { nov23BlogPosts } from './nov23-blog';
 import { nov24BlogPosts } from './nov24-blog';
+import { dec16BlogPosts } from './dec16-blog';
 import { nov18BlogPosts } from './nov18-blog';
 import { nov17BlogPosts } from './nov17-blog';
 import { nov16BlogPosts } from './nov16-blog';
@@ -171,7 +172,7 @@ const evergreenBlogPosts = [
 ] as const;
 
 // The dated daily batch is the newest family content and must precede evergreen posts.
-export const blogPosts: readonly { slug: string; title: string; excerpt: string; published?: string; updated?: string }[] = [];
+export const blogPosts: readonly { slug: string; title: string; excerpt: string; published?: string; updated?: string; thumbnail?: string }[] = [...dec16BlogPosts];
 
 export const staffingOffer = {
   included: [
