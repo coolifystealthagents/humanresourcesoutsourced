@@ -1,0 +1,31 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/payroll-services-outsourcing.before.md",
+  "before_sha256": "640cddaf1d38d12b60a20353f0d9d761925f11ceba4b8be15431cccb3f79015f",
+  "audit_path": "publishing/humanizer/payroll-services-outsourcing.audit.md",
+  "final_sha256": "72c3f077a60e961b4576654468250061b380ecfa108e2356eea0a33ba452ea6f",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "payroll services outsourcing",
+    "What is payroll outsourcing and how it works",
+    "Benefits of outsourcing payroll services",
+    "Typical costs involved in payroll outsourcing",
+    "Steps to implement payroll outsourcing",
+    "Common challenges and solutions",
+    "FAQ: How does payroll outsourcing ensure compliance with tax laws?",
+    "How does payroll outsourcing ensure compliance with tax laws?",
+    "Who is legally responsible for payroll taxes?",
+    "What records should we keep?",
+    "How do we check the provider's work?",
+    "What if a tax rule changes?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
