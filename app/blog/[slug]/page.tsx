@@ -10,6 +10,7 @@ import { ActiveTableOfContents } from '../../article-toc';
 import { dec16BlogArticles, type GuideArticle } from '../../dec16-blog';
 import { dec17BlogArticles } from '../../dec17-blog';
 import { dec29BlogArticles } from '../../dec29-blog';
+import { dec30BlogArticles } from '../../dec30-blog';
 
 const allRichArticles = { ...richArticles, ...generatedArticles };
 const metadataTitleOverrides: Record<string, string> = {
@@ -31,7 +32,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const post = blogPosts.find((item) => item.slug === slug);
   if (!post) return {};
   const article = allRichArticles[slug];
-  const guide = dec16BlogArticles[slug] ?? dec17BlogArticles[slug] ?? dec29BlogArticles[slug];
+  const guide = dec16BlogArticles[slug] ?? dec17BlogArticles[slug] ?? dec29BlogArticles[slug] ?? dec30BlogArticles[slug];
   const title = metadataTitleOverrides[slug] ?? guide?.title ?? article?.title ?? post.title;
   const description = guide?.description ?? article?.description ?? post.excerpt;
   const url = `${base}/blog/${slug}`;
@@ -49,7 +50,7 @@ export default async function Post({ params }: Params) {
   const { slug } = await params;
   const post = blogPosts.find((item) => item.slug === slug);
   if (!post) notFound();
-  const guide = dec16BlogArticles[slug] ?? dec17BlogArticles[slug] ?? dec29BlogArticles[slug];
+  const guide = dec16BlogArticles[slug] ?? dec17BlogArticles[slug] ?? dec29BlogArticles[slug] ?? dec30BlogArticles[slug];
   if (guide) return <GuideArticlePage guide={guide} />;
   const article = allRichArticles[slug];
 

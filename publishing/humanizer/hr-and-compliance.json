@@ -1,0 +1,29 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/hr-and-compliance.before.md",
+  "before_sha256": "cf96002afa98d4c49ccf9698457d837cb4eea2858a1c3b5606587be0827bba75",
+  "audit_path": "publishing/humanizer/hr-and-compliance.audit.md",
+  "final_sha256": "824c9a03ea080e7472d53745aae24603aebde837113b9cbc63e3616410195b1b",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "hr and compliance",
+    "What is HR compliance and why it matters",
+    "Key elements of an effective HR compliance program",
+    "Steps to create and maintain HR compliance",
+    "Common compliance challenges and solutions",
+    "Impact of non-compliance on organizations",
+    "FAQ: How often should HR compliance programs be updated?",
+    "How often should HR compliance programs be updated?",
+    "What counts as HR compliance?",
+    "Do small firms need an HR compliance program?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
