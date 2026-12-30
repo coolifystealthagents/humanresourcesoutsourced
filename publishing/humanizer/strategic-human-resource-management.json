@@ -1,0 +1,31 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/strategic-human-resource-management.before.md",
+  "before_sha256": "0f1ed0868eb0d1c3753ae1d0b48151aad182c48604d5f5a17a44756297cd4d7a",
+  "audit_path": "publishing/humanizer/strategic-human-resource-management.audit.md",
+  "final_sha256": "0031c4ac94fe792a888aa4a86c6bc931876d35b2254f04dc256e13bc40f59f46",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "strategic human resource management",
+    "What is strategic human resource management (SHRM)?",
+    "How SHRM aligns HR practices with business strategy",
+    "Key components of SHRM",
+    "Benefits of adopting strategic HRM",
+    "Examples of strategic HRM in practice",
+    "FAQ: How does SHRM differ from traditional HR management?",
+    "How does SHRM differ from traditional HR management?",
+    "What are the main parts of SHRM?",
+    "How can a small firm start with SHRM?",
+    "What does SHRM cost?",
+    "Can SHRM be outsourced?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
